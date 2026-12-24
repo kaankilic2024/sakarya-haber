@@ -6,6 +6,10 @@ on:
         description: Sadece test maili gönder
         type: boolean
         default: false
+      hemen:
+        description: Mail saatini beklemeden gönder
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -21,17 +25,18 @@ jobs:
           python-version: "3.12"
           cache: pip
       - run: pip install -q -r requirements.txt
-      - run: python bot.py
+      - run: python -u bot.py
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           MAIL_ADRES: ${{ secrets.MAIL_ADRES }}
           MAIL_SIFRE: ${{ secrets.MAIL_SIFRE }}
           MAIL_ALICI: ${{ secrets.MAIL_ALICI }}
           TEST_MAIL: ${{ inputs.test_mail }}
+          HEMEN: ${{ inputs.hemen }}
       - name: Hafızayı kaydet
+        if: always()
         run: |
-          [ -f gorulenler.json ] || exit 0
-          git add gorulenler.json rss_durumu.json
+          for d in gorulenler.json rss_durumu.json; do [ -f $d ] && git add $d; done
           git diff --cached --quiet && exit 0
           git config user.name haber-bot
           git config user.email haber-bot@users.noreply.github.com

@@ -39,8 +39,9 @@
   ],
   "sakarya_icindeki_olaylari_da_gonder": false,
   "en_fazla_saat": 24,
-  "gemini_model": "gemini-flash-latest",
+  "gemini_modelleri": ["gemini-flash-latest", "gemini-3.6-flash", "gemini-3.5-flash-lite"],
   "haric_degil": [
     "sakaryagazetesi.com.tr"
-  ]
+  ],
+  "mail_saatleri": [8, 11, 14, 17, 20, 23]
 }
