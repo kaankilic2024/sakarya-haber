@@ -1,0 +1,46 @@
+{
+  "aramalar": [
+    "Sakaryalı",
+    "Sakarya",
+    "Adapazarı",
+    "Adapazarlı",
+    "Sakaryaspor",
+    "\"Sakarya Üniversitesi\"",
+    "\"Sakarya Uygulamalı Bilimler\"",
+    "\"Sakarya nüfusuna kayıtlı\"",
+    "Sakarya Akyazı",
+    "Sakarya Hendek",
+    "Sakarya Karasu",
+    "Sakarya Sapanca",
+    "Sakarya Geyve",
+    "Sakarya Serdivan",
+    "Sakarya Erenler",
+    "Sakarya Arifiye",
+    "Sakarya Pamukova",
+    "Sakarya Kaynarca",
+    "Sakarya Ferizli",
+    "Sakarya Kocaali",
+    "Sakarya Söğütlü",
+    "Sakarya Taraklı",
+    "Sakarya Karapürçek",
+    "Sakarya Kocaeli",
+    "Sakarya Düzce",
+    "Sakarya Bolu",
+    "Sakarya Bilecik",
+    "Sakarya Bursa",
+    "Sakarya İstanbul",
+    "Sakarya Ankara",
+    "Sakarya Antalya"
+  ],
+  "haric_kaynaklar": [
+    "medyabar",
+    "adahaber",
+    "ada haber"
+  ],
+  "sakarya_icindeki_olaylari_da_gonder": false,
+  "en_fazla_saat": 24,
+  "gemini_model": "gemini-flash-latest",
+  "haric_degil": [
+    "sakaryagazetesi.com.tr"
+  ]
+}
