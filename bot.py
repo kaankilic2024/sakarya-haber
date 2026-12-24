@@ -14,7 +14,7 @@ HAFIZA = KOK / "gorulenler.json"
 SITELER = json.loads((KOK / "siteler.json").read_text("utf-8"))
 RSS_DOSYA = KOK / "rss_durumu.json"   # bulunan RSS adresleri; bulunamayanlar haftada bir yeniden denenir
 KAYNAK_DOSYA = KOK / "kaynaklar.json"   # Google/Bing'den gelen sitelerin Sakarya sitesi olup olmadığı
-YEREL = re.compile(r"sakarya|adapazar|sapanca|serdivan|akyazi|arifiye|pamukova|ferizli|geyve|kocaali|(?:karasu|hendek) (?:haber|gazete)")
+YEREL = re.compile(r"sakarya|adapazar|sapanca|serdivan|akyazi|arifiye|pamukova|ferizli|geyve|kocaali|(?:karasu|hendek) ?(?:son ?)?(?:haber|gazete)|[a-z]54\b")
 ILGILI = re.compile(r"sakarya|adapazar|sapanca|serdivan|akyazi|arifiye|pamukova|ferizli|geyve|karapurcek|kocaali")
 GUN = 86400
 PARTI = 100
@@ -229,30 +229,41 @@ def haric(h):
     if h["site"].removeprefix("www.") in AYAR["haric_degil"]:
         return False   # adı Sakarya ama başka ilin gazetesi
     k = sadelestir(h["kaynak"] + " " + h["site"])
-    if re.search(r"sakarya|adapazar|akyazi|arifiye|karasu haber|karasuhaber|hendek haber|hendekhaber|sapanca|[a-z]54\b", k):
+    if YEREL.search(k):
         return True
     # Kelime başından eşleşmeli: "adahaber" bursadahaber.com sitesini elemesin
     return any(re.search(r"(?<![a-z0-9'])" + re.escape(sadelestir(x)), k) for x in AYAR["haric_kaynaklar"])
 
 
-def kendini_tanit(alan):
-    """Sitenin ana sayfasındaki başlık ve açıklama; okunamazsa None."""
+def siteye_bak(alan):
+    """(tanıtım yazısı, Sakarya sitesi mi) döndürür; ana sayfa okunamazsa (None, None)."""
     try:
         sayfa = ana_sayfa(alan)[0].decode("utf-8", "ignore")
     except (requests.RequestException, ValueError):
-        return None
+        return None, None
     if not sayfa:
-        return None
-    b = re.search(r"<title[^>]*>(.*?)</title>", sayfa, re.I | re.S)
-    a = next((m for m in re.findall(r"<meta\s[^>]+>", sayfa, re.I) if re.search(r"""name=["']?description""", m, re.I)), "")
-    a = re.search(r"""content=(["'])(.*?)\1""", a, re.I | re.S)
-    return temiz((b[1] if b else "") + " | " + (a[2] if a else ""))[:500]
+        return None, None
+    baslik = re.search(r"<title[^>]*>(.*?)</title>", sayfa, re.I | re.S)
+    tanitim = [baslik[1] if baslik else ""]
+    for m in re.findall(r"<meta\s[^>]+>", sayfa, re.I):
+        if re.search(r"""name=["']?(?:description|keywords)""", m, re.I):
+            c = re.search(r"""content=(["'])(.*?)\1""", m, re.I | re.S)
+            tanitim.append(c[2] if c else "")
+    tanitim = temiz(" | ".join(tanitim))[:600]
+    metin = re.sub(r"<(script|style)\b.*?</\1>", " ", sayfa, flags=re.I | re.S)
+    return tanitim, yerel_mi(tanitim, temiz(metin))
 
 
-def yerel_mi(tanitim):
-    """Kendini Sakarya sitesi diye tanıtıyorsa True. Birçok ili sayan bölge ve ülke siteleri yerel sayılmaz."""
-    t = sadelestir(tanitim)
-    return bool(YEREL.search(t)) and len({m[0].rstrip("'’") for m in ILLER.finditer(t)}) < 3
+def yerel_mi(tanitim, metin=""):
+    """Kendini Sakarya sitesi diye tanıtıyorsa ya da ana sayfasında Sakarya öbür illerden kat kat fazla geçiyorsa True."""
+    t, m = sadelestir(tanitim), sadelestir(metin)
+    if YEREL.search(t) and len({x[0].rstrip("'’") for x in ILLER.finditer(t)}) < 3:
+        return True   # birçok ili sayan bölge ve ülke siteleri buraya girmez
+    iller = {}
+    for x in ILLER.finditer(m):
+        iller[x[0][:5]] = iller.get(x[0][:5], 0) + 1
+    n = len(re.findall("sakarya|adapazar", m))
+    return n >= 8 and n >= 3 * max(iller.values(), default=0)
 
 
 def yerelleri_ayikla(haberler):
@@ -264,8 +275,8 @@ def yerelleri_ayikla(haberler):
     yeni = [a for a in dict.fromkeys(map(alan, haberler)) if a and a not in liste
             and simdi - kayit.get(a, {}).get("t", 0) > (60 if a in kayit and kayit[a]["yerel"] is not None else 3) * GUN]
     with ThreadPoolExecutor(48) as havuz:
-        for a, t in zip(yeni, havuz.map(kendini_tanit, yeni)):
-            kayit[a] = {"yerel": None if t is None else yerel_mi(t), "t": simdi, "tanitim": (t or "")[:120]}
+        for a, (t, y) in zip(yeni, havuz.map(siteye_bak, yeni)):
+            kayit[a] = {"yerel": y, "t": simdi, "tanitim": (t or "")[:120]}
     KAYNAK_DOSYA.write_text(json.dumps(kayit, ensure_ascii=False, indent=0, sort_keys=True), "utf-8")
     kalan = [h for h in haberler if alan(h) in liste or not kayit.get(alan(h), {}).get("yerel")]
     print(f"Kaynak kontrolü: {len(yeni)} yeni site, {len(haberler) - len(kalan)} haber Sakarya sitesinden olduğu için elendi")
