@@ -41,7 +41,7 @@ jobs:
       - name: Hafızayı kaydet
         if: always() && !inputs.kuru
         run: |
-          for d in gorulenler.json rss_durumu.json; do [ -f $d ] && git add $d; done
+          for d in gorulenler.json rss_durumu.json kaynaklar.json; do [ -f $d ] && git add $d; done
           git diff --cached --quiet && exit 0
           git config user.name haber-bot
           git config user.email haber-bot@users.noreply.github.com

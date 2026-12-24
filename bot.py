@@ -13,6 +13,8 @@ AYAR = json.loads((KOK / "ayarlar.json").read_text("utf-8"))
 HAFIZA = KOK / "gorulenler.json"
 SITELER = json.loads((KOK / "siteler.json").read_text("utf-8"))
 RSS_DOSYA = KOK / "rss_durumu.json"   # bulunan RSS adresleri; bulunamayanlar haftada bir yeniden denenir
+KAYNAK_DOSYA = KOK / "kaynaklar.json"   # Google/Bing'den gelen sitelerin Sakarya sitesi olup olmadığı
+YEREL = re.compile(r"sakarya|adapazar|sapanca|serdivan|akyazi|arifiye|pamukova|ferizli|geyve|kocaali|(?:karasu|hendek) (?:haber|gazete)")
 ILGILI = re.compile(r"sakarya|adapazar|sapanca|serdivan|akyazi|arifiye|pamukova|ferizli|geyve|karapurcek|kocaali")
 GUN = 86400
 PARTI = 100
@@ -233,6 +235,43 @@ def haric(h):
     return any(re.search(r"(?<![a-z0-9'])" + re.escape(sadelestir(x)), k) for x in AYAR["haric_kaynaklar"])
 
 
+def kendini_tanit(alan):
+    """Sitenin ana sayfasındaki başlık ve açıklama; okunamazsa None."""
+    try:
+        sayfa = ana_sayfa(alan)[0].decode("utf-8", "ignore")
+    except (requests.RequestException, ValueError):
+        return None
+    if not sayfa:
+        return None
+    b = re.search(r"<title[^>]*>(.*?)</title>", sayfa, re.I | re.S)
+    a = next((m for m in re.findall(r"<meta\s[^>]+>", sayfa, re.I) if re.search(r"""name=["']?description""", m, re.I)), "")
+    a = re.search(r"""content=(["'])(.*?)\1""", a, re.I | re.S)
+    return temiz((b[1] if b else "") + " | " + (a[2] if a else ""))[:500]
+
+
+def yerel_mi(tanitim):
+    """Kendini Sakarya sitesi diye tanıtıyorsa True. Birçok ili sayan bölge ve ülke siteleri yerel sayılmaz."""
+    t = sadelestir(tanitim)
+    return bool(YEREL.search(t)) and len({m[0].rstrip("'’") for m in ILLER.finditer(t)}) < 3
+
+
+def yerelleri_ayikla(haberler):
+    """Adından anlaşılmayan Sakarya sitelerini (Haberlisin gibi) ana sayfalarına bakarak eler."""
+    simdi = int(time.time())
+    kayit = json.loads(KAYNAK_DOSYA.read_text("utf-8")) if KAYNAK_DOSYA.exists() else {}
+    liste = {a for l in SITELER.values() for a in l} | set(AYAR["haric_degil"])
+    alan = lambda h: h["site"].lower().removeprefix("www.")
+    yeni = [a for a in dict.fromkeys(map(alan, haberler)) if a and a not in liste
+            and simdi - kayit.get(a, {}).get("t", 0) > (60 if a in kayit and kayit[a]["yerel"] is not None else 3) * GUN]
+    with ThreadPoolExecutor(48) as havuz:
+        for a, t in zip(yeni, havuz.map(kendini_tanit, yeni)):
+            kayit[a] = {"yerel": None if t is None else yerel_mi(t), "t": simdi, "tanitim": (t or "")[:120]}
+    KAYNAK_DOSYA.write_text(json.dumps(kayit, ensure_ascii=False, indent=0, sort_keys=True), "utf-8")
+    kalan = [h for h in haberler if alan(h) in liste or not kayit.get(alan(h), {}).get("yerel")]
+    print(f"Kaynak kontrolü: {len(yeni)} yeni site, {len(haberler) - len(kalan)} haber Sakarya sitesinden olduğu için elendi")
+    return kalan
+
+
 def topla():
     haberler, hata, toplam, bas = [], 0, 0, time.time()
     for tur, url in akislar():
@@ -254,7 +293,7 @@ def topla():
         sys.exit("Hiçbir haber kaynağına ulaşılamadı.")
     RSS_DOSYA.write_text(json.dumps(durum, ensure_ascii=False, indent=0), "utf-8")
     sinir = time.time() - AYAR["en_fazla_saat"] * 3600
-    return [h for h in haberler if h["zaman"] >= sinir and not haric(h)]
+    return yerelleri_ayikla([h for h in haberler if h["zaman"] >= sinir and not haric(h)])
 
 
 ISTEM = """Sakarya'daki yerel bir gazetede çalışan muhabire haber seçiyorsun.
