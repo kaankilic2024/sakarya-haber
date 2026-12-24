@@ -284,7 +284,8 @@
 "rss": "https://www.canakkaleolay.com/rss",
 "deneme": 1798147023,
 "neden": "",
-"tarandi": true
+"tarandi": true,
+"hata": 1
 },
 "bogazgazetesi.com.tr": {
 "rss": "https://www.bogazgazetesi.com.tr/rss",
@@ -988,8 +989,7 @@
 "rss": "https://www.devrimgazetesi.com.tr/rss/",
 "deneme": 1798147038,
 "neden": "",
-"tarandi": true,
-"hata": 1
+"tarandi": true
 },
 "cerkezkoybakis.com": {
 "rss": "https://cerkezkoybakis.com/rss.xml",
@@ -1312,8 +1312,7 @@
 "rss": "https://haberci.com.tr/feed",
 "deneme": 1798147044,
 "neden": "",
-"tarandi": true,
-"hata": 1
+"tarandi": true
 },
 "karabukpostasi.com.tr": {
 "rss": null,
@@ -1340,8 +1339,7 @@
 "rss": "https://www.kilispostasi.com/rss.xml",
 "deneme": 1798147044,
 "neden": "",
-"tarandi": true,
-"hata": 1
+"tarandi": true
 },
 "kilisolay.com": {
 "rss": "https://www.kilisolay.com/rss",
