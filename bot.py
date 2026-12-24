@@ -1,8 +1,8 @@
 """Sakarya dışındaki, Sakarya'yı ilgilendiren haberleri bulup mail atar."""
-import calendar, html, io, json, os, re, smtplib, sys, time
-from concurrent.futures import ThreadPoolExecutor
+import calendar, hashlib, html, io, json, os, queue, re, smtplib, sys, threading, time
 from email.message import EmailMessage
 from pathlib import Path
+from time import monotonic
 from urllib.parse import parse_qs, quote_plus, urljoin, urlparse
 
 import feedparser
@@ -35,6 +35,60 @@ usak van yozgat zonguldak aksaray bayburt karaman kirikkale batman sirnak bartin
 kibris kktc almanya hollanda belcika avusturya isvicre fransa ingiltere londra abd amerika kanada avustralya isvec norvec danimarka
 italya ispanya rusya azerbaycan kosova makedonya bulgaristan bosna arabistan katar dubai avrupa gurbetci izmit gebze bodrum alanya inegol""".split(), key=len, reverse=True)) + r")(?:['’]|\b|l[iu]\b|spor\b)")
 BASLIKLAR = {"User-Agent": "Mozilla/5.0 (sakarya-haber RSS okuyucu)"}
+
+
+SORUNLAR = []   # doluysa çalışma "başarısız" biter, GitHub depo sahibine mail atar (günde en fazla bir kez)
+
+
+def oku(dosya, bos):
+    """Dosya yoksa ya da bozulmuşsa boş değerle devam eder; bozuk hafıza botu kilitlemesin."""
+    try:
+        veri = json.loads(dosya.read_text("utf-8"))
+        if isinstance(veri, type(bos)):
+            return veri
+    except FileNotFoundError:
+        return bos
+    except (ValueError, OSError):
+        pass
+    print("Bozuk dosya, sıfırdan başlanıyor:", dosya.name)
+    SORUNLAR.append(f"{dosya.name} bozulmuştu, sıfırlandı")
+    return bos
+
+
+def yaz(dosya, veri, **kw):
+    """Yarım yazılmış dosya kalmasın diye önce yanına yazıp sonra yerine koyar."""
+    gecici = dosya.with_suffix(".tmp")
+    gecici.write_text(json.dumps(veri, ensure_ascii=False, **kw), "utf-8")
+    gecici.replace(dosya)
+
+
+def paralel(islev, isler, sure):
+    """İşleri aynı anda yapar. Hata veren ya da süresinde bitmeyen iş None olur, ötekileri etkilemez."""
+    sonuc, sira, son = {}, queue.SimpleQueue(), monotonic() + sure
+    for x in enumerate(isler):
+        sira.put(x)
+
+    def calis():
+        while monotonic() < son:
+            try:
+                i, x = sira.get_nowait()
+            except queue.Empty:
+                return
+            try:
+                sonuc[i] = islev(x)
+            except Exception as e:   # bir sitenin bozuk verisi bütün taramayı durdurmasın
+                print("Atlandı:", x, type(e).__name__)
+    isciler = [threading.Thread(target=calis, daemon=True) for _ in range(min(48, len(isler)))]
+    for t in isciler:
+        t.start()
+    for t in isciler:
+        t.join(max(0, son - monotonic()))
+    bitenler = dict(sonuc)
+    return [bitenler.get(i) for i in range(len(isler))]
+
+
+def iz(link):
+    return hashlib.sha1(link.encode("utf-8", "ignore")).hexdigest()[:16]
 
 
 def sadelestir(s):
@@ -159,7 +213,8 @@ def site_tara(il, alan, d):
     simdi = int(time.time())
     d = dict(d or {})
     if not d.get("rss"):
-        if simdi - d.get("deneme", 0) < 7 * GUN:
+        # RSS'i olmayan siteye haftada bir, o an ulaşılamayana günde bir yeniden bakılır
+        if simdi - d.get("deneme", 0) < (7 if d.get("neden") == "RSS yok" else 1) * GUN:
             return [], d
         rss, neden = rss_bul(alan)
         d = {"rss": rss, "deneme": simdi, "neden": neden}
@@ -182,11 +237,19 @@ def site_tara(il, alan, d):
 
 
 def siteleri_tara():
-    durum = json.loads(RSS_DOSYA.read_text("utf-8")) if RSS_DOSYA.exists() else {}
+    durum = oku(RSS_DOSYA, {})
     isler = [(il, a) for il, l in SITELER.items() for a in l]
-    with ThreadPoolExecutor(48) as havuz:
-        sonuc = list(havuz.map(lambda x: site_tara(x[0], x[1], durum.get(x[1])), isler))
+    sonuc = paralel(lambda x: site_tara(x[0], x[1], durum.get(x[1])), isler, 150)
+    for i, (_, a) in enumerate(isler):
+        if sonuc[i] is None:
+            d = dict(durum.get(a) or {})
+            if d.get("rss"):
+                d["hata"] = d.get("hata", 0) + 1
+            sonuc[i] = [], d
     yeni = {a: d for (_, a), (_, d) in zip(isler, sonuc)}
+    okunan, hatali = sum(bool(d.get("rss")) for d in yeni.values()), sum(bool(d.get("hata")) for d in yeni.values())
+    if hatali > okunan / 2:
+        SORUNLAR.append(f"{okunan} şehir sitesinin {hatali} tanesi okunamadı")
     print(f"Şehir siteleri: {sum(bool(d.get('rss')) for d in yeni.values())}/{len(isler)} sitenin RSS'i var, "
           f"{sum(bool(d.get('hata')) for d in yeni.values())} tanesi bu sefer okunamadı")
     return [h for l, _ in sonuc for h in l], yeni
@@ -238,7 +301,7 @@ def haric(h):
 def siteye_bak(alan):
     """(tanıtım yazısı, Sakarya sitesi mi) döndürür; ana sayfa okunamazsa (None, None)."""
     try:
-        sayfa = ana_sayfa(alan)[0].decode("utf-8", "ignore")
+        sayfa = ana_sayfa(alan)[0][:1_500_000].decode("utf-8", "ignore")
     except (requests.RequestException, ValueError):
         return None, None
     if not sayfa:
@@ -255,54 +318,58 @@ def siteye_bak(alan):
 
 
 def yerel_mi(tanitim, metin=""):
-    """Kendini Sakarya sitesi diye tanıtıyorsa ya da ana sayfasında Sakarya öbür illerden kat kat fazla geçiyorsa True."""
+    """Kendini Sakarya sitesi diye tanıtıyorsa ya da ana sayfası Sakarya'nın ilçeleriyle doluysa True.
+    Sadece "Sakarya" sayısına bakılmaz: Sakarya'da büyük bir olay olduğu gün ulusal siteler de elenirdi."""
     t, m = sadelestir(tanitim), sadelestir(metin)
     if YEREL.search(t) and len({x[0].rstrip("'’") for x in ILLER.finditer(t)}) < 3:
         return True   # birçok ili sayan bölge ve ülke siteleri buraya girmez
-    iller = {}
-    for x in ILLER.finditer(m):
-        iller[x[0][:5]] = iller.get(x[0][:5], 0) + 1
-    n = len(re.findall("sakarya|adapazar", m))
-    return n >= 8 and n >= 3 * max(iller.values(), default=0)
+    ilceler = "adapazari akyazi arifiye erenler ferizli geyve hendek karapurcek karasu kaynarca kocaali pamukova sapanca serdivan sogutlu tarakli"
+    return len(re.findall("sakarya|adapazar", m)) >= 8 and sum(i in m for i in ilceler.split()) >= 8
 
 
 def yerelleri_ayikla(haberler):
     """Adından anlaşılmayan Sakarya sitelerini (Haberlisin gibi) ana sayfalarına bakarak eler."""
     simdi = int(time.time())
-    kayit = json.loads(KAYNAK_DOSYA.read_text("utf-8")) if KAYNAK_DOSYA.exists() else {}
+    kayit = oku(KAYNAK_DOSYA, {})
     liste = {a for l in SITELER.values() for a in l} | set(AYAR["haric_degil"])
     alan = lambda h: h["site"].lower().removeprefix("www.")
     yeni = [a for a in dict.fromkeys(map(alan, haberler)) if a and a not in liste
             and simdi - kayit.get(a, {}).get("t", 0) > (60 if a in kayit and kayit[a]["yerel"] is not None else 3) * GUN]
-    with ThreadPoolExecutor(48) as havuz:
-        for a, (t, y) in zip(yeni, havuz.map(siteye_bak, yeni)):
-            kayit[a] = {"yerel": y, "t": simdi, "tanitim": (t or "")[:120]}
-    KAYNAK_DOSYA.write_text(json.dumps(kayit, ensure_ascii=False, indent=0, sort_keys=True), "utf-8")
+    for a, c in zip(yeni, paralel(siteye_bak, yeni, 90)):
+        t, y = c or (None, None)
+        kayit[a] = {"yerel": y, "t": simdi, "tanitim": (t or "")[:120]}
+    yaz(KAYNAK_DOSYA, kayit, indent=0, sort_keys=True)
     kalan = [h for h in haberler if alan(h) in liste or not kayit.get(alan(h), {}).get("yerel")]
     print(f"Kaynak kontrolü: {len(yeni)} yeni site, {len(haberler) - len(kalan)} haber Sakarya sitesinden olduğu için elendi")
     return kalan
 
 
 def topla():
-    haberler, hata, toplam, bas = [], 0, 0, time.time()
+    haberler, hata, toplam, bas, ust_uste = [], 0, 0, time.time(), {"google": 0, "bing": 0}
     for tur, url in akislar():
+        if ust_uste[tur] >= 4:
+            continue   # engelliyor, bu çalışmada üstüne gitme
         toplam += 1
         try:
             r = requests.get(url, headers=BASLIKLAR, timeout=25)
             r.raise_for_status()
-            haberler += cozumle(tur, r.content)
-        except requests.RequestException as e:
+            haberler += list(cozumle(tur, r.content))
+            ust_uste[tur] = 0
+        except Exception as e:
             hata += 1
-            print("Akış okunamadı:", tur, type(e).__name__, getattr(e.response, "status_code", ""))
+            ust_uste[tur] += 1
+            print("Akış okunamadı:", tur, type(e).__name__, getattr(getattr(e, "response", None), "status_code", ""))
         time.sleep(1)
     print(f"Google/Bing: {toplam - hata}/{toplam} arama okundu, {len(haberler)} sonuç, {time.time() - bas:.0f} sn")
+    if ust_uste["google"] >= 4:
+        SORUNLAR.append("Google Haberler aramaları engelliyor")
     bas = time.time()
     site_haberleri, durum = siteleri_tara()
     print(f"Şehir siteleri {time.time() - bas:.0f} sn sürdü")
     haberler += site_haberleri
     if hata == toplam and not any(d.get("rss") for d in durum.values()):
         sys.exit("Hiçbir haber kaynağına ulaşılamadı.")
-    RSS_DOSYA.write_text(json.dumps(durum, ensure_ascii=False, indent=0), "utf-8")
+    yaz(RSS_DOSYA, durum, indent=0)
     sinir = time.time() - AYAR["en_fazla_saat"] * 3600
     return yerelleri_ayikla([h for h in haberler if h["zaman"] >= sinir and not haric(h)])
 
@@ -330,11 +397,14 @@ def ai_sor(istem, veri):
     """JSON dizisi döndürür. Bir modelin kotası doluysa sıradakini dener; hiçbiri olmazsa None."""
     govde = {"contents": [{"parts": [{"text": istem + json.dumps(veri, ensure_ascii=False)}]}],
              "generationConfig": {"responseMimeType": "application/json"}}
+    son = monotonic() + 240   # takılan yapay zeka çalışmanın süresini bitirmesin
     for model in AYAR["gemini_modelleri"]:
         for deneme in range(2):
+            if monotonic() > son:
+                return None
             try:
                 r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
-                                  json=govde, headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip()}, timeout=180)
+                                  json=govde, headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip()}, timeout=100)
                 if r.status_code != 200:
                     print(f"Yapay zeka {model}: {r.status_code}", re.sub(r"\s+", " ", r.text)[:700])
                     if r.status_code in (500, 503) and not deneme:
@@ -386,8 +456,8 @@ def grupla(kuyruk, gonderilmis):
                                          for i, h in enumerate(kuyruk)], "gonderilmis": gonderilmis})
     sonuc, alinan = [], set()
     for g in c or []:
-        nolar = [n for n in dict.fromkeys(g.get("nolar") if isinstance(g.get("nolar"), list) else [])
-                 if type(n) is int and 0 <= n < len(kuyruk) and n not in alinan]
+        nolar = g.get("nolar") if isinstance(g.get("nolar"), list) else []
+        nolar = list(dict.fromkeys(n for n in nolar if type(n) is int and 0 <= n < len(kuyruk) and n not in alinan))
         if not nolar:
             continue
         alinan.update(nolar)
@@ -415,7 +485,7 @@ def mail_at(kesin, belirsiz):
                   f'<div style="font-size:14px;margin-top:4px">{e(h.get("neden") or "")}</div>')
             if h.get("diger"):
                 s += ('<div style="font-size:13px;color:#555;margin-top:4px">Diğer kaynaklar: ' + ", ".join(
-                    f'<a href="{e(d["link"])}" style="color:#555">{e(d["kaynak"])}</a>' for d in h["diger"][:6]) + "</div>")
+                    f'<a href="{e(d["link"])}" style="color:#555">{e(d["kaynak"])}</a>' for d in h["diger"][:4]) + "</div>")
             s += "</div>"
         return s
 
@@ -439,16 +509,33 @@ def mail_at(kesin, belirsiz):
         for h in kesin + belirsiz:
             print(" >", h["karar"], "YURTDIŞI" if h.get("yurtdisi") else "", h.get("ceviri", ""), "|", h["sehir"], "|", h["baslik"], "|", h["neden"], "| +", [d["kaynak"] for d in h.get("diger", [])])
         return
-    with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as s:
-        s.login(os.environ["MAIL_ADRES"].strip(), "".join(os.environ["MAIL_SIFRE"].split()))
-        s.send_message(m)
+    for deneme in range(3):
+        try:
+            with smtplib.SMTP_SSL("smtp.gmail.com", 465, timeout=60) as s:
+                s.login(os.environ["MAIL_ADRES"].strip(), "".join(os.environ["MAIL_SIFRE"].split()))
+                s.send_message(m)
+            return
+        except (smtplib.SMTPException, OSError) as e:
+            # Günlük herkese açık: hata metninde alıcı adresi olabilir, yalnızca türü ve kodu yazılır
+            hata = f"{type(e).__name__} {getattr(e, 'smtp_code', '')}"
+            print("Mail gönderilemedi:", hata)
+            if isinstance(e, (smtplib.SMTPAuthenticationError, smtplib.SMTPRecipientsRefused)):
+                break
+            time.sleep(20)
+    sys.exit(f"Mail gönderilemedi ({hata}). Haberler kuyrukta, sonraki çalışmada yeniden denenecek.")
 
 
 def toplu_gonder(kuyruk):
-    """Birikenleri tek mailde yollar. Gmail uzun maili kestiği için 75 haberden fazlası ikinci maile geçer."""
+    """Birikenleri tek mailde yollar. Gmail uzun maili kestiği için sığmayanlar ikinci maile geçer."""
     kuyruk = sorted(kuyruk, key=lambda h: (h["karar"] == "belirsiz", -h["zaman"]))
     while kuyruk:
-        p, kuyruk = kuyruk[:75], kuyruk[75:]
+        n = boy = 0
+        while n < len(kuyruk) and boy < 85_000:   # Gmail 102 KB'tan sonrasını gizliyor
+            h = kuyruk[n]
+            yazilar = [h["baslik"], h["link"], h["neden"]] + [d["link"] + d["kaynak"] for d in h.get("diger", [])[:4]]
+            boy += 650 + sum(len(html.escape(x).encode()) + 60 for x in yazilar)
+            n += 1
+        p, kuyruk = kuyruk[:n], kuyruk[n:]
         mail_at([h for h in p if h["karar"] != "belirsiz"], [h for h in p if h["karar"] == "belirsiz"])
 
 
@@ -470,34 +557,38 @@ def main():
         sys.exit("Eksik gizli ayar: " + ", ".join(eksik))
     if os.environ.get("TEST_MAIL") == "true":
         mail_at([{"baslik": "Test: bot mail atabiliyor", "link": "https://news.google.com", "kaynak": "Bot",
-                  "zaman": simdi, "sehir": "", "neden": "Kurulum tamam."}], [])
+                  "zaman": simdi, "sehir": "", "karar": "evet", "neden": "Kurulum tamam."}], [])
         print("Test maili gönderildi.")
         return
-    hafiza = json.loads(HAFIZA.read_text("utf-8")) if HAFIZA.exists() else {}
+    hafiza = oku(HAFIZA, {})
     kuyruk, son_mail, deneme = hafiza.get("kuyruk", []), hafiza.get("son_mail", 0), hafiza.get("deneme", 0)
     zorla = os.environ.get("HEMEN") == "true"
     if gece_mi(simdi) and not zorla and not vakti_geldi(simdi, hafiza.get("son_tarama", 0), AYAR["gece"]["tarama_saatleri"]):
         print("Gece: tarama saati değil, geçildi")
         return
     gorulen = [g for g in hafiza.get("gorulen", []) if simdi - g["t"] < 4 * GUN]
+    for g in gorulen:
+        if g["l"].startswith("http"):   # eski kayıtlar uzun bağlantıyı tutuyordu
+            g["l"] = iz(g["l"])
+    mail_hata = hafiza.get("mail_hata", 0)
     gonderilmis = [g for g in hafiza.get("gonderilmis", []) if simdi - g["t"] < 2 * GUN]
     eski = hafiza.get("bekleyen", [])
     # Yapay zekanın bir gün boyunca karar veremediği haber artık güncel değildir
     bekleyen = [h for h in eski if simdi - h["ilk"] < GUN] if isinstance(eski, list) else []
     bilinen = [set(g["k"]) for g in gorulen + bekleyen]
-    linkler = {g["l"]: g for g in gorulen} | {h["link"]: None for h in bekleyen}
+    linkler = {g["l"]: g for g in gorulen} | {iz(h["link"]): None for h in bekleyen}
 
     def goruldu(h, k):
-        g = {"t": int(simdi), "l": h["link"], "k": sorted(k)}
+        g = {"t": int(simdi), "l": iz(h["link"]), "k": sorted(k)}
         gorulen.append(g)
-        linkler[h["link"]] = g
+        linkler[g["l"]] = g
 
     # Özeti olanlar öne: aynı haberin en bilgili kopyası kalsın
     yeni = elenen = 0
     for h in sorted(topla(), key=lambda h: (not h["ozet"], -h["zaman"])):
         k = kelimeler(h["baslik"])
-        if h["link"] in linkler:
-            g = linkler[h["link"]]
+        if iz(h["link"]) in linkler:
+            g = linkler[iz(h["link"])]
             if g and simdi - g["t"] > GUN:
                 g["t"] = int(simdi)   # akışta durdukça unutma, yoksa tarihsiz haber tekrar gider
             continue
@@ -514,14 +605,15 @@ def main():
             goruldu(h, [])
             continue
         bilinen.append(k)
-        linkler[h["link"]] = None
+        linkler[iz(h["link"])] = None
         bekleyen.append({"k": sorted(k), "ilk": int(simdi), **{a: h[a] for a in (
             "baslik", "link", "ozet", "kaynak", "zaman", "tarihsiz")}})
     print(f"Yeni haber: {yeni}, kuralla elenen: {elenen}, yapay zekayı bekleyen: {len(bekleyen)}")
 
     def kaydet():
-        HAFIZA.write_text(json.dumps({"gorulen": gorulen, "bekleyen": bekleyen, "kuyruk": kuyruk, "son_mail": son_mail,
-                                      "deneme": deneme, "son_tarama": int(simdi), "gonderilmis": gonderilmis}, ensure_ascii=False), "utf-8")
+        yaz(HAFIZA, {"gorulen": gorulen, "bekleyen": bekleyen, "kuyruk": kuyruk, "son_mail": son_mail, "deneme": deneme,
+                     "son_tarama": int(simdi), "gonderilmis": gonderilmis, "son_uyari": hafiza.get("son_uyari", 0),
+                     "mail_hata": mail_hata})
 
     def kuyruga(h, karar, sehir="", neden="", yurtdisi=False, ceviri=""):
         goruldu(h, h["k"])
@@ -535,6 +627,9 @@ def main():
     kaydet()
     if not zorla and (gece_mi(simdi) or not vakti_geldi(simdi, son_mail, AYAR["mail_saatleri"])):
         return   # gece bulunanlar sabahki ilk maili bekler
+    if not zorla and simdi - mail_hata < 55 * 60:
+        print("Az önce mail gönderilemedi, bir saat sonra yeniden denenecek")
+        return
     # Ücretsiz kotayı tüketmemek için yapay zeka yalnızca mail saatinde çalışır
     # Kota yetmezse önce en değerliler sorulmuş olsun
     bekleyen.sort(key=lambda h: (not GUCLU.search(sadelestir(h["baslik"] + " " + h["ozet"])),
@@ -548,14 +643,16 @@ def main():
         if c is None:
             kalan.append(h)
         else:
-            kuyruga(h, c["karar"], str(c.get("sehir") or ""), str(c.get("neden") or ""),
-                    c.get("yurtdisi") is True, str(c.get("ceviri") or ""))
+            sehir, neden, ceviri = (x if isinstance(x, str) else "" for x in (c.get("sehir"), c.get("neden"), c.get("ceviri")))
+            kuyruga(h, c["karar"], sehir[:40], neden[:250], c.get("yurtdisi") is True, ceviri[:250])
     bekleyen = kalan
     deneme += 1
     if bekleyen and deneme < AI_DENEME:
         kaydet()   # yarım mail atma; sonraki çalışmada kalanlar tamamlanıp tek mail gider
         print(f"{len(bekleyen)} haber kaldı, mail sonraki çalışmaya bırakıldı")
         return
+    if bekleyen and not kararlar:
+        SORUNLAR.append("Gemini çalışmadı (kota, anahtar ya da model adı)")
     kalan = []
     for h in bekleyen:
         if GUCLU.search(sadelestir(h["baslik"] + " " + h["ozet"])):
@@ -566,7 +663,12 @@ def main():
     kaydet()   # mail hata verirse haberler kuyrukta kalır, sonraki çalışmada yeniden denenir
     olaylar = grupla(kuyruk, [g["b"] for g in gonderilmis]) if kuyruk else []
     if olaylar:
-        toplu_gonder(olaylar)
+        try:
+            toplu_gonder(olaylar)
+        except SystemExit:
+            mail_hata = int(simdi)   # yapay zeka hakkını her çalışmada boşa harcama
+            kaydet()
+            raise
         print("Mail gönderildi:", len(kuyruk), "haber,", len(olaylar), "olay")
         gonderilmis += [{"t": int(simdi), "b": h["baslik"]} for h in olaylar]
     else:
@@ -575,5 +677,18 @@ def main():
     kaydet()
 
 
+def uyar():
+    """Bot çalışmaya devam ediyor ama bir şey bozuksa günde bir kez çalışmayı "başarısız" bitirir."""
+    hafiza = oku(HAFIZA, {})
+    for x in SORUNLAR:
+        print("SORUN:", x)
+    if SORUNLAR and hafiza and time.time() - hafiza.get("son_uyari", 0) > GUN:
+        hafiza["son_uyari"] = int(time.time())
+        yaz(HAFIZA, hafiza)
+        sys.exit("Haber taraması sürüyor ama bakılması gereken sorunlar var: " + "; ".join(SORUNLAR))
+
+
 if __name__ == "__main__":
     main()
+    if os.environ.get("KURU") != "true":
+        uyar()

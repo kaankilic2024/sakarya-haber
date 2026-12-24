@@ -8,3 +8,9 @@ Arama kelimeleri ve hariç tutulan siteler `ayarlar.json`, taranan şehir sitele
 Haberler biriktirilir ve `ayarlar.json` içindeki `mail_saatleri` saatlerinde tek mailde gönderilir. Yeni haber yoksa mail gitmez.
 
 Gece 01.00-08.30 arasında yalnızca `gece` ayarındaki saatlerde (04.30 ve 08.00) taranır, mail gitmez; bulunanlar 08.30 mailine kalır.
+
+## Bir şey bozulursa
+- Çalışma kırmızı biterse günlükteki `SORUN:` satırına bakın. GitHub bunu depo sahibine mail atar.
+- Mail gitmiyorsa: Gmail şifresi değiştiyse uygulama şifresi de silinir, yenisini alıp `MAIL_SIFRE` gizli ayarını güncelleyin.
+- Bot hiç çalışmıyorsa: cron-job.org görevine ve GitHub token'ının bitiş tarihine bakın.
+- Gemini bir modeli kapatırsa `ayarlar.json` içindeki `gemini_modelleri` listesine yenisini ekleyin.

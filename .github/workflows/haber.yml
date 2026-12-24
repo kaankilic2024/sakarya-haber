@@ -21,9 +21,11 @@ concurrency:
 jobs:
   tara:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 25
     steps:
       - uses: actions/checkout@v5
+        with:
+          fetch-depth: 2
       - uses: actions/setup-python@v6
         with:
           python-version: "3.12"
@@ -40,10 +42,4 @@ jobs:
           KURU: ${{ inputs.kuru }}
       - name: Hafızayı kaydet
         if: always() && !inputs.kuru
-        run: |
-          for d in gorulenler.json rss_durumu.json kaynaklar.json; do [ -f $d ] && git add $d; done
-          git diff --cached --quiet && exit 0
-          git config user.name haber-bot
-          git config user.email haber-bot@users.noreply.github.com
-          git commit -qm "hafıza"
-          git pull -q --rebase && git push -q
+        run: bash kaydet.sh
