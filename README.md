@@ -6,3 +6,5 @@ Gizli ayarlar (Settings > Secrets and variables > Actions): `GEMINI_API_KEY`, `M
 Arama kelimeleri ve hariç tutulan siteler `ayarlar.json`, taranan şehir siteleri `siteler.json` içindedir. Hangi sitenin RSS adresinin bulunduğu `rss_durumu.json` dosyasında görünür.
 
 Haberler biriktirilir ve `ayarlar.json` içindeki `mail_saatleri` saatlerinde tek mailde gönderilir. Yeni haber yoksa mail gitmez.
+
+Gece 01.00-08.30 arasında yalnızca `gece` ayarındaki saatlerde (04.30 ve 08.00) taranır, mail gitmez; bulunanlar 08.30 mailine kalır.

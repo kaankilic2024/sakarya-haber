@@ -58,5 +58,6 @@
   "haric_degil": [
     "sakaryagazetesi.com.tr"
   ],
-  "mail_saatleri": [8, 11, 14, 17, 20, 23]
+  "mail_saatleri": [8.5, 11, 14, 17, 20, 23],
+  "gece": {"baslangic": 1, "bitis": 8.5, "tarama_saatleri": [4.5, 8]}
 }

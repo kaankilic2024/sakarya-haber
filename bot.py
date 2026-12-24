@@ -402,12 +402,15 @@ def toplu_gonder(kuyruk):
         mail_at([h for h in p if h["karar"] != "belirsiz"], [h for h in p if h["karar"] == "belirsiz"])
 
 
-def mail_vakti(simdi, son_mail):
-    """Son maildan beri bir mail saati (Türkiye saatiyle) geçtiyse True."""
+def vakti_geldi(simdi, son, saatler):
+    """Son işlemden beri listedeki saatlerden biri (Türkiye saatiyle) geçtiyse True."""
     tr = simdi + 3 * 3600
-    gece = tr - tr % GUN
-    saatler = [gece + g * GUN + s * 3600 for g in (-1, 0) for s in AYAR["mail_saatleri"]]
-    return max(x for x in saatler if x <= tr) > son_mail + 3 * 3600
+    gun = tr - tr % GUN
+    return max(x for x in (gun + g * GUN + s * 3600 for g in (-1, 0) for s in saatler) if x <= tr) > son + 3 * 3600
+
+
+def gece_mi(simdi):
+    return AYAR["gece"]["baslangic"] <= (simdi + 3 * 3600) % GUN / 3600 < AYAR["gece"]["bitis"]
 
 
 def main():
@@ -422,6 +425,10 @@ def main():
         return
     hafiza = json.loads(HAFIZA.read_text("utf-8")) if HAFIZA.exists() else {}
     kuyruk, son_mail, deneme = hafiza.get("kuyruk", []), hafiza.get("son_mail", 0), hafiza.get("deneme", 0)
+    zorla = os.environ.get("HEMEN") == "true"
+    if gece_mi(simdi) and not zorla and not vakti_geldi(simdi, hafiza.get("son_tarama", 0), AYAR["gece"]["tarama_saatleri"]):
+        print("Gece: tarama saati değil, geçildi")
+        return
     gorulen = [g for g in hafiza.get("gorulen", []) if simdi - g["t"] < 4 * GUN]
     gonderilmis = [g for g in hafiza.get("gonderilmis", []) if simdi - g["t"] < 2 * GUN]
     eski = hafiza.get("bekleyen", [])
@@ -464,7 +471,7 @@ def main():
 
     def kaydet():
         HAFIZA.write_text(json.dumps({"gorulen": gorulen, "bekleyen": bekleyen, "kuyruk": kuyruk, "son_mail": son_mail,
-                                      "deneme": deneme, "gonderilmis": gonderilmis}, ensure_ascii=False), "utf-8")
+                                      "deneme": deneme, "son_tarama": int(simdi), "gonderilmis": gonderilmis}, ensure_ascii=False), "utf-8")
 
     def kuyruga(h, karar, sehir="", neden="", yurtdisi=False, ceviri=""):
         goruldu(h, h["k"])
@@ -476,8 +483,8 @@ def main():
                            **{a: h[a] for a in ("baslik", "link", "kaynak", "zaman", "tarihsiz")}})
 
     kaydet()
-    if not (mail_vakti(simdi, son_mail) or os.environ.get("HEMEN") == "true"):
-        return
+    if not zorla and (gece_mi(simdi) or not vakti_geldi(simdi, son_mail, AYAR["mail_saatleri"])):
+        return   # gece bulunanlar sabahki ilk maili bekler
     # Ücretsiz kotayı tüketmemek için yapay zeka yalnızca mail saatinde çalışır
     # Kota yetmezse önce en değerliler sorulmuş olsun
     bekleyen.sort(key=lambda h: (not GUCLU.search(sadelestir(h["baslik"] + " " + h["ozet"])),
