@@ -64,7 +64,8 @@ def kural_ele(h):
 
 
 def akislar():
-    for a in AYAR["aramalar"]:
+    # Google/Bing'i yormamak için her çalışmada aramaların yarısı yapılır; her arama saatte bir tekrarlanır
+    for a in AYAR["aramalar"][int(time.time() // 1800) % 2::2]:
         yield "google", ("https://news.google.com/rss/search?q=" + quote_plus(a + " when:1d")
                          + "&hl=tr&gl=TR&ceid=TR:tr")
         yield "bing", ("https://www.bing.com/news/search?q=" + quote_plus(a)
@@ -236,7 +237,7 @@ def topla():
         except requests.RequestException as e:
             hata += 1
             print("Akış okunamadı:", tur, type(e).__name__, getattr(e.response, "status_code", ""))
-        time.sleep(0.5)
+        time.sleep(1)
     print(f"Google/Bing: {toplam - hata}/{toplam} arama okundu, {len(haberler)} sonuç, {time.time() - bas:.0f} sn")
     bas = time.time()
     site_haberleri, durum = siteleri_tara()
