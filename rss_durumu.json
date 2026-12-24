@@ -79,7 +79,8 @@
 "rss": "https://amasyaninsesi.com/rss/latest-posts",
 "deneme": 1798147020,
 "neden": "",
-"tarandi": true
+"tarandi": true,
+"hata": 1
 },
 "sonsoz.com.tr": {
 "rss": "https://sonsoz.com.tr/rss",
@@ -137,7 +138,8 @@
 "rss": "https://www.7martgazetesi.net/rss",
 "deneme": 1798147020,
 "neden": "",
-"tarandi": true
+"tarandi": true,
+"hata": 1
 },
 "sesgazetesi.com.tr": {
 "rss": "https://sesgazetesi.com.tr/rss",
@@ -307,7 +309,8 @@
 "rss": "https://www.karatekin.com.tr/?feed=rss2",
 "deneme": 1798147024,
 "neden": "",
-"tarandi": true
+"tarandi": true,
+"hata": 1
 },
 "corumhaber.net": {
 "rss": "https://corumhaber.net/rss",
@@ -366,7 +369,8 @@
 "rss": "https://hudutgazetesi.com/rss",
 "deneme": 1798147025,
 "neden": "",
-"tarandi": true
+"tarandi": true,
+"hata": 1
 },
 "vatandasgazetesi.com.tr": {
 "rss": "https://www.vatandasgazetesi.com.tr/rss",
@@ -686,7 +690,8 @@
 "rss": "https://www.kirsehirarenagazetesi.com/feed/",
 "deneme": 1798147031,
 "neden": "",
-"tarandi": true
+"tarandi": true,
+"hata": 1
 },
 "ozgurkocaeli.com.tr": {
 "rss": "https://ozgurkocaeli.com.tr/rss.xml",
@@ -738,7 +743,8 @@
 "rss": "https://www.kutahyapostasigazetesi.com.tr/feed/",
 "deneme": 1798147032,
 "neden": "",
-"tarandi": true
+"tarandi": true,
+"hata": 1
 },
 "malatyasonsoz.com.tr": {
 "rss": "https://malatyasonsoz.com.tr/rss.xml",
@@ -797,7 +803,8 @@
 "rss": "https://www.mardiniletisimgazetesi.com.tr/feed/",
 "deneme": 1798147034,
 "neden": "",
-"tarandi": true
+"tarandi": true,
+"hata": 1
 },
 "mardinlife.com": {
 "rss": "https://www.mardinlife.com/feed/rss",
@@ -942,7 +949,8 @@
 "rss": "https://www.siirtpress.com/feed",
 "deneme": 1798147037,
 "neden": "",
-"tarandi": true
+"tarandi": true,
+"hata": 1
 },
 "artisiirt.com": {
 "rss": null,
@@ -1018,7 +1026,8 @@
 "rss": "https://tokathaber60.com/feed/",
 "deneme": 1798147038,
 "neden": "",
-"tarandi": true
+"tarandi": true,
+"hata": 1
 },
 "takagazete.com.tr": {
 "rss": "https://www.takagazete.com.tr/rss",
@@ -1194,7 +1203,8 @@
 "rss": "https://www.ilgazetesi.com.tr/service/rss.php",
 "deneme": 1798147042,
 "neden": "",
-"tarandi": true
+"tarandi": true,
+"hata": 1
 },
 "mansetgazetesi.net": {
 "rss": "https://mansetgazetesi.net/rss",
@@ -1206,7 +1216,8 @@
 "rss": "https://www.gazetekale.com/service/rss.php",
 "deneme": 1798147042,
 "neden": "",
-"tarandi": true
+"tarandi": true,
+"hata": 1
 },
 "batmancagdas.com": {
 "rss": "https://www.batmancagdas.com/rss",
@@ -1287,7 +1298,8 @@
 "rss": "http://www.igdirdogusgazetesi.com/rss.php",
 "deneme": 1798147043,
 "neden": "",
-"tarandi": true
+"tarandi": true,
+"hata": 1
 },
 "guvengazetesi.com.tr": {
 "rss": "https://guvengazetesi.com.tr/rss.xml",
@@ -1379,6 +1391,237 @@
 "duzcemanset.com.tr": {
 "rss": "https://duzcemanset.com.tr/rss/genel.xml",
 "deneme": 1798147045,
+"neden": "",
+"tarandi": true
+},
+"arti49.com": {
+"rss": "https://www.arti49.com/service/rss.php",
+"deneme": 1798151525,
+"neden": "",
+"tarandi": true
+},
+"yeniposta.de": {
+"rss": "https://yeniposta.de/feed/",
+"deneme": 1798151525,
+"neden": "",
+"tarandi": true
+},
+"camiahaber.com": {
+"rss": "https://camiahaber.com/feed/",
+"deneme": 1798151525,
+"neden": "",
+"tarandi": true
+},
+"perspektif.eu": {
+"rss": "https://perspektif.eu/feed",
+"deneme": 1798151525,
+"neden": "",
+"tarandi": true
+},
+"avrupa-postasi.com": {
+"rss": "https://www.avrupa-postasi.com/rss",
+"deneme": 1798151525,
+"neden": "",
+"tarandi": true
+},
+"merhaba.info": {
+"rss": "https://www.merhaba.info/feed/",
+"deneme": 1798151525,
+"neden": "",
+"tarandi": true
+},
+"almanyabulteni.de": {
+"rss": "https://www.almanyabulteni.de/rss.xml",
+"deneme": 1798151525,
+"neden": "",
+"tarandi": true
+},
+"sonhaber.eu": {
+"rss": "https://www.sonhaber.eu/rss",
+"deneme": 1798151525,
+"neden": "",
+"tarandi": true
+},
+"hurriyet.de": {
+"rss": "https://www.hurriyet.de/feed",
+"deneme": 1798151525,
+"neden": "",
+"tarandi": true
+},
+"avrupaninsesi.com": {
+"rss": "https://avrupaninsesi.com/rss.xml",
+"deneme": 1798151525,
+"neden": "",
+"tarandi": true
+},
+"dogus.nl": {
+"rss": null,
+"deneme": 1798151525,
+"neden": "RSS yok"
+},
+"turkinfo.nl": {
+"rss": "https://www.turkinfo.nl/rss",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"ufuk.nl": {
+"rss": "https://ufuk.nl/feed",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"belhaber.be": {
+"rss": "https://belhaber.be/feed/",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"gundem.be": {
+"rss": null,
+"deneme": 1798151526,
+"neden": "ConnectTimeout"
+},
+"belcikahaber.be": {
+"rss": "https://belcikahaber.be/rss.xml",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"haberjournal.at": {
+"rss": "https://haberjournal.at/rss/",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"yenivatan.at": {
+"rss": "https://www.yenivatan.at/feed/",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"havadis.at": {
+"rss": null,
+"deneme": 1798151526,
+"neden": "RSS yok"
+},
+"avusturyahaber.at": {
+"rss": "https://avusturyahaber.at/rss.xml",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"pusulaswiss.ch": {
+"rss": null,
+"deneme": 1798151526,
+"neden": "ConnectTimeout"
+},
+"haberpodium.ch": {
+"rss": "https://www.haberpodium.ch/feed/",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"isvicreninsesi.ch": {
+"rss": "https://isvicreninsesi.ch/feed/",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"postgazetesi.ch": {
+"rss": "https://www.postgazetesi.ch/service/rss.php",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"londragazete.com": {
+"rss": "https://londragazete.com/index.php/feed/",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"olaygazete.co.uk": {
+"rss": "https://olaygazete.co.uk/feed",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"avrupagazete.co.uk": {
+"rss": "https://www.avrupagazete.co.uk/rss",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"eurovizyon.co.uk": {
+"rss": "https://www.eurovizyon.co.uk/rss",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"acikgazete.com": {
+"rss": null,
+"deneme": 1798151526,
+"neden": "RSS yok"
+},
+"turkishpress.co.uk": {
+"rss": "https://www.turkishpress.co.uk/rss",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"amerikabulteni.com": {
+"rss": "https://amerikabulteni.com/feed/",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"bizimanadolu.com": {
+"rss": null,
+"deneme": 1798151526,
+"neden": "RSS yok"
+},
+"haber.dk": {
+"rss": "https://haber.dk/feed",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"isvecpostasi.com": {
+"rss": null,
+"deneme": 1798151526,
+"neden": "ReadTimeout"
+},
+"kircaalihaber.com": {
+"rss": null,
+"deneme": 1798151526,
+"neden": "RSS yok"
+},
+"kosovaport.com": {
+"rss": "https://kosovaport.com/feed",
+"deneme": 1798151526,
+"neden": "",
+"tarandi": true
+},
+"timebalkan.com": {
+"rss": "https://timebalkan.com/feed/",
+"deneme": 1798151527,
+"neden": "",
+"tarandi": true
+},
+"yenibalkan.com": {
+"rss": "https://www.yenibalkan.com/rss.xml",
+"deneme": 1798151527,
+"neden": "",
+"tarandi": true
+},
+"kibrisgazetesi.com": {
+"rss": null,
+"deneme": 1798151527,
+"neden": "RSS yok"
+},
+"yeniduzen.com": {
+"rss": "https://www.yeniduzen.com/rss/",
+"deneme": 1798151527,
 "neden": "",
 "tarandi": true
 }
