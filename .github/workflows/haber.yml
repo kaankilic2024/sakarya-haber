@@ -25,6 +25,7 @@ jobs:
     steps:
       - uses: actions/checkout@v5
         with:
+          ref: ${{ github.ref_name }}   # sırada bekleyen çalışma, başladığı andaki en yeni hafızayı alsın
           fetch-depth: 2
       - uses: actions/setup-python@v6
         with:
