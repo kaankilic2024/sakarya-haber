@@ -10,6 +10,10 @@ on:
         description: Mail saatini beklemeden gönder
         type: boolean
         default: false
+      kuru:
+        description: Mail atma, sonucu sadece günlüğe yaz
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -33,8 +37,9 @@ jobs:
           MAIL_ALICI: ${{ secrets.MAIL_ALICI }}
           TEST_MAIL: ${{ inputs.test_mail }}
           HEMEN: ${{ inputs.hemen }}
+          KURU: ${{ inputs.kuru }}
       - name: Hafızayı kaydet
-        if: always()
+        if: always() && !inputs.kuru
         run: |
           for d in gorulenler.json rss_durumu.json; do [ -f $d ] && git add $d; done
           git diff --cached --quiet && exit 0
