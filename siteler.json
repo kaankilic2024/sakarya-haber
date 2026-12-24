@@ -78,5 +78,19 @@
   "Karabük": ["karabukpostasi.com.tr", "bolgeninsesigazetesi.com", "karabukderinhaber.com"],
   "Kilis": ["kiliskenthaber.com", "kilispostasi.com", "kilisolay.com"],
   "Osmaniye": ["basakgazetesi.com", "hasretgazetesi.com.tr", "akdenizgazetesi.com"],
-  "Düzce": ["duzcepostasi.com", "duzceparantez.com", "duzcemanset.com.tr"]
+  "Düzce": ["duzcepostasi.com", "duzceparantez.com", "duzcemanset.com.tr"],
+  "Almanya": ["arti49.com", "yeniposta.de", "camiahaber.com", "perspektif.eu", "avrupa-postasi.com", "merhaba.info", "almanyabulteni.de", "sonhaber.eu", "hurriyet.de", "avrupaninsesi.com"],
+  "Hollanda": ["dogus.nl", "turkinfo.nl", "ufuk.nl"],
+  "Belçika": ["belhaber.be", "gundem.be", "belcikahaber.be"],
+  "Avusturya": ["haberjournal.at", "yenivatan.at", "havadis.at", "avusturyahaber.at"],
+  "İsviçre": ["pusulaswiss.ch", "haberpodium.ch", "isvicreninsesi.ch", "postgazetesi.ch"],
+  "İngiltere": ["londragazete.com", "olaygazete.co.uk", "avrupagazete.co.uk", "eurovizyon.co.uk", "acikgazete.com", "turkishpress.co.uk"],
+  "ABD": ["amerikabulteni.com"],
+  "Kanada": ["bizimanadolu.com"],
+  "Danimarka": ["haber.dk"],
+  "İsveç": ["isvecpostasi.com"],
+  "Bulgaristan": ["kircaalihaber.com"],
+  "Kosova": ["kosovaport.com"],
+  "Kuzey Makedonya": ["timebalkan.com", "yenibalkan.com"],
+  "KKTC": ["kibrisgazetesi.com", "yeniduzen.com"]
 }

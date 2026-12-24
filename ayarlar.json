@@ -30,7 +30,17 @@
     "Sakarya Bursa",
     "Sakarya İstanbul",
     "Sakarya Ankara",
-    "Sakarya Antalya"
+    "Sakarya Antalya",
+    "Sakarya gurbetçi",
+    "Sakarya Almanya",
+    "Sakarya Avrupa",
+    "Sakarya yurt dışı"
+  ],
+  "yabanci_aramalar": [
+    ["Sakarya OR Adapazarı OR Adapazari", "de", "DE"],
+    ["Sakarya OR Adapazarı OR Adapazari", "nl", "NL"],
+    ["Sakarya OR Adapazarı OR Adapazari", "fr", "FR"],
+    ["Sakarya OR Adapazarı OR Adapazari", "en", "US"]
   ],
   "haric_kaynaklar": [
     "medyabar",
