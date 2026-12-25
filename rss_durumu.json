@@ -15,7 +15,8 @@
 "rss": "https://adanatorosgazetesi.net/rss",
 "deneme": 1798147020,
 "neden": "",
-"tarandi": true
+"tarandi": true,
+"hata": 1
 },
 "isikgazetesi.com": {
 "rss": "https://isikgazetesi.com/rss.xml",
@@ -214,7 +215,8 @@
 "rss": "https://www.bitlishaber13.net/rss",
 "deneme": 1798147022,
 "neden": "",
-"tarandi": true
+"tarandi": true,
+"hata": 1
 },
 "bitlisdogruhaber.com": {
 "rss": null,
@@ -686,8 +688,7 @@
 "rss": "https://www.kirsehirarenagazetesi.com/feed/",
 "deneme": 1798147031,
 "neden": "",
-"tarandi": true,
-"hata": 1
+"tarandi": true
 },
 "ozgurkocaeli.com.tr": {
 "rss": "https://ozgurkocaeli.com.tr/rss.xml",
@@ -972,7 +973,8 @@
 "rss": "https://www.sivasirade.com/service/rss.php",
 "deneme": 1798147037,
 "neden": "",
-"tarandi": true
+"tarandi": true,
+"hata": 15
 },
 "sivasekspres.com": {
 "rss": "https://www.sivasekspres.com/service/rss.php",
