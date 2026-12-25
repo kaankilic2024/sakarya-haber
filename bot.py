@@ -23,7 +23,7 @@ AI_DENEME = 3   # yapay zeka bir mail saatinde bu kadar çalışmada bitiremezse
 YER = r"(?:sakarya|adapazari|sapanca|serdivan|akyazi|arifiye|pamukova|ferizli|geyve|karapurcek|kocaali|hendek|karasu)"
 ICINDE = re.compile(r"\b" + YER + r"['’]?(?:n?da|n?de|ta|te)(?:ki)?\b")
 BOS_KONU = re.compile(r"namaz vakt|ezan vakt|iftar vakt|imsak|imsakiye|hava durumu|nobetci eczane|elektrik kesinti|su kesinti|kesinti mesai|sular ne zaman|elektrikler ne zaman|"
-                      r"vefat edenler|vefat listesi|(?:findik|altin|akaryakit|benzin|motorin) fiyat|dolar kuru|kimdir|"
+                      r"vefat edenler|vefat listesi|(?:findik|altin) fiyat|akaryakit|motorin|dolar kuru|kimdir|"
                       r"sakarya gaz|karadeniz gaz|"
                       r"burc yorum|son depremler|meydan muharebe|meydan savas|sakarya zaferi")
 BAG = re.compile(r"sakarya|adapazar|sapanca|serdivan|akyazi|arifiye|pamukova|ferizli|geyve|karapurcek|kocaali|hendek|karasu|"
