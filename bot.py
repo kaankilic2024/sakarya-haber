@@ -22,7 +22,7 @@ EN_FAZLA_PARTI = 3   # bir mail saatinde en fazla 300 haber sorulur; günlük ü
 AI_DENEME = 3   # yapay zeka bir mail saatinde bu kadar çalışmada bitiremezse eldekiler gönderilir
 YER = r"(?:sakarya|adapazari|sapanca|serdivan|akyazi|arifiye|pamukova|ferizli|geyve|karapurcek|kocaali|hendek|karasu)"
 ICINDE = re.compile(r"\b" + YER + r"['’]?(?:n?da|n?de|ta|te)(?:ki)?\b")
-BOS_KONU = re.compile(r"namaz vakt|ezan vakt|iftar vakt|imsak|imsakiye|hava durumu|nobetci eczane|elektrik kesinti|su kesinti|kesinti mesai|sular ne zaman|elektrikler ne zaman|"
+BOS_KONU = re.compile(r"namaz vakt|ezan vakt|iftar vakt|imsak|imsakiye|hava durumu|nobetci eczane|elektrik kesinti|su kesinti|kesinti mesai|kesinti yasan|kesinti liste|sular ne zaman|elektrikler ne zaman|"
                       r"vefat edenler|vefat listesi|(?:findik|altin) fiyat|akaryakit|motorin|dolar kuru|kimdir|"
                       r"sakarya gaz|karadeniz gaz|"
                       r"burc yorum|son depremler|meydan muharebe|meydan savas|sakarya zaferi")
@@ -396,32 +396,34 @@ HABERLER:
 """
 
 
+AKSAYAN = set()   # bu çalışmada cevap vermeyen modeller sona bırakılır, her seferinde yeniden beklenmez
+
+
 def ai_sor(istem, veri):
-    """JSON dizisi döndürür. Bir modelin kotası doluysa sıradakini dener; hiçbiri olmazsa None."""
+    """JSON dizisi döndürür. Bir model yoğunsa ya da kotası doluysa hemen sıradakine geçer; hiçbiri olmazsa None."""
     govde = {"contents": [{"parts": [{"text": istem + json.dumps(veri, ensure_ascii=False)}]}],
              "generationConfig": {"responseMimeType": "application/json"}}
-    son = monotonic() + 240   # takılan yapay zeka çalışmanın süresini bitirmesin
-    for model in AYAR["gemini_modelleri"]:
-        for deneme in range(2):
+    son = monotonic() + 330   # takılan yapay zeka çalışmanın süresini bitirmesin
+    for tur in range(2):
+        for model in sorted(AYAR["gemini_modelleri"], key=lambda m: m in AKSAYAN):
             if monotonic() > son:
                 return None
             try:
                 r = requests.post(f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
                                   json=govde, headers={"x-goog-api-key": os.environ["GEMINI_API_KEY"].strip()}, timeout=100)
-                if r.status_code != 200:
+                if r.status_code == 200:
+                    metin = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"]
+                                    if not p.get("thought"))
+                    cevap = json.loads(metin)
+                    if isinstance(cevap, list) and all(isinstance(x, dict) for x in cevap):
+                        return cevap
+                    print(f"Yapay zeka {model}: beklenmeyen cevap")
+                else:
                     print(f"Yapay zeka {model}: {r.status_code}", re.sub(r"\s+", " ", r.text)[:700])
-                    if r.status_code in (500, 503) and not deneme:
-                        time.sleep(15)
-                        continue
-                    break
-                metin = "".join(p.get("text", "") for p in r.json()["candidates"][0]["content"]["parts"]
-                                if not p.get("thought"))
-                cevap = json.loads(metin)
-                if isinstance(cevap, list) and all(isinstance(x, dict) for x in cevap):
-                    return cevap
-                print(f"Yapay zeka {model}: beklenmeyen cevap")
             except (requests.RequestException, KeyError, IndexError, ValueError, TypeError, AttributeError) as e:
                 print(f"Yapay zeka {model}:", type(e).__name__)
+            AKSAYAN.add(model)
+        time.sleep(15)
     return None
 
 
@@ -451,14 +453,34 @@ VERİ:
 """
 
 
+def benzerlikle_grupla(kuyruk, gonderilmis):
+    """Yapay zeka çalışmazsa yedek: başlıklarının yarıya yakını ortak olan haberleri aynı olay sayar."""
+    def yakin(a, b):
+        return min(len(a), len(b)) >= 4 and len(a & b) / len(a | b) >= 0.45
+    eski, sonuc = [kelimeler(b) for b in gonderilmis], []
+    for h in sorted(kuyruk, key=lambda h: h["karar"] == "belirsiz"):
+        k = kelimeler(h["baslik"])
+        if any(yakin(k, e) for e in eski):
+            print(" = daha önce gönderilmiş (benzerlik):", h["baslik"])
+            continue
+        ayni = next((g for g in sonuc if yakin(k, kelimeler(g["baslik"]))), None)
+        if ayni:
+            ayni["diger"].append({"kaynak": h["kaynak"], "link": h["link"]})
+        else:
+            sonuc.append({**h, "diger": []})
+    return sonuc
+
+
 def grupla(kuyruk, gonderilmis):
-    """Aynı olayı tek habere indirir, öbür siteleri "diger" altına koyar. Yapay zeka çalışmazsa listeyi aynen döndürür."""
+    """Aynı olayı tek habere indirir, öbür siteleri "diger" altına koyar. Yapay zeka çalışmazsa başlık benzerliğine bakar."""
     if len(kuyruk) < 2 and not gonderilmis:
         return kuyruk
     c = ai_sor(GRUP_ISTEM, {"haberler": [{"no": i, "baslik": h["baslik"], "sehir": h["sehir"], "neden": h["neden"]}
                                          for i, h in enumerate(kuyruk)], "gonderilmis": gonderilmis})
+    if c is None:
+        return benzerlikle_grupla(kuyruk, gonderilmis)
     sonuc, alinan = [], set()
-    for g in c or []:
+    for g in c:
         nolar = g.get("nolar") if isinstance(g.get("nolar"), list) else []
         nolar = list(dict.fromkeys(n for n in nolar if type(n) is int and 0 <= n < len(kuyruk) and n not in alinan))
         if not nolar:
