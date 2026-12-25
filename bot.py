@@ -22,7 +22,9 @@ EN_FAZLA_PARTI = 3   # bir mail saatinde en fazla 300 haber sorulur; günlük ü
 AI_DENEME = 3   # yapay zeka bir mail saatinde bu kadar çalışmada bitiremezse eldekiler gönderilir
 YER = r"(?:sakarya|adapazari|sapanca|serdivan|akyazi|arifiye|pamukova|ferizli|geyve|karapurcek|kocaali|hendek|karasu)"
 ICINDE = re.compile(r"\b" + YER + r"['’]?(?:n?da|n?de|ta|te)(?:ki)?\b")
-BOS_KONU = re.compile(r"namaz vakt|ezan vakt|iftar vakt|imsak|imsakiye|hava durumu|nobetci eczane|elektrik kesinti|su kesinti|"
+BOS_KONU = re.compile(r"namaz vakt|ezan vakt|iftar vakt|imsak|imsakiye|hava durumu|nobetci eczane|elektrik kesinti|su kesinti|kesinti mesai|sular ne zaman|elektrikler ne zaman|"
+                      r"vefat edenler|vefat listesi|(?:findik|altin|akaryakit|benzin|motorin) fiyat|dolar kuru|kimdir|"
+                      r"sakarya gaz|karadeniz gaz|"
                       r"burc yorum|son depremler|meydan muharebe|meydan savas|sakarya zaferi")
 BAG = re.compile(r"sakarya|adapazar|sapanca|serdivan|akyazi|arifiye|pamukova|ferizli|geyve|karapurcek|kocaali|hendek|karasu|"
                  r"erenler|kaynarca|sogutlu|tarakli")
@@ -130,7 +132,7 @@ def akislar():
                          + "&hl=tr&gl=TR&ceid=TR:tr")
         yield "bing", ("https://www.bing.com/news/search?q=" + quote_plus(a)
                        + "&format=rss&setlang=tr&cc=TR&qft=" + quote_plus('interval="7"'))
-    for q, dil, ulke in AYAR["yabanci_aramalar"]:
+    for q, dil, ulke in AYAR["yabanci_aramalar"][int(time.time() // 1800) % 2::2]:
         yield "google", (f"https://news.google.com/rss/search?q={quote_plus(q + ' when:1d')}"
                          f"&hl={dil}&gl={ulke}&ceid={ulke}:{dil}")
 
@@ -345,7 +347,7 @@ def yerelleri_ayikla(haberler):
 
 
 def topla():
-    haberler, hata, toplam, bas, ust_uste = [], 0, 0, time.time(), {"google": 0, "bing": 0}
+    haberler, hata, toplam, bas, ust_uste, google = [], 0, 0, time.time(), {"google": 0, "bing": 0}, 0
     for tur, url in akislar():
         if ust_uste[tur] >= 4:
             continue   # engelliyor, bu çalışmada üstüne gitme
@@ -355,13 +357,14 @@ def topla():
             r.raise_for_status()
             haberler += list(cozumle(tur, r.content))
             ust_uste[tur] = 0
+            google += tur == "google"
         except Exception as e:
             hata += 1
             ust_uste[tur] += 1
             print("Akış okunamadı:", tur, type(e).__name__, getattr(getattr(e, "response", None), "status_code", ""))
-        time.sleep(1)
+        time.sleep(3 if tur == "google" else 1)
     print(f"Google/Bing: {toplam - hata}/{toplam} arama okundu, {len(haberler)} sonuç, {time.time() - bas:.0f} sn")
-    if ust_uste["google"] >= 4:
+    if google < 3:   # arada geri çevrilen aramalar olağan, bir sonraki çalışmada yakalanır
         SORUNLAR.append("Google Haberler aramaları engelliyor")
     bas = time.time()
     site_haberleri, durum = siteleri_tara()
