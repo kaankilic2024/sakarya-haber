@@ -164,6 +164,11 @@
 "tanitim": "Daily Sabah | Latest & Breaking News from Turkey | Istanbul | Latest news on politics, business, lifestyle, sports and m",
 "yerel": false
 },
+"demokratkocaeli.com": {
+"t": 1798187522,
+"tanitim": "",
+"yerel": null
+},
 "dha.com.tr": {
 "t": 1798162328,
 "tanitim": "Demirören Haber Ajansı | Güncel Son Dakika Gündem, Magazin, Ekonomi ve Yaşam Haberleri | DHA Güncel haberlerin, son daki",
@@ -178,6 +183,11 @@
 "t": 1798178529,
 "tanitim": "Diyarbakır Haber, Diyarbakır Son Dakika Haberleri | Diyarbakır haberleri, son dakika gelişmeleri, yerel gündem, siyaset,",
 "yerel": false
+},
+"diyarbakirolay.com.tr": {
+"t": 1798187522,
+"tanitim": "",
+"yerel": null
 },
 "dosyahaber.com": {
 "t": 1798162328,
@@ -334,6 +344,11 @@
 "tanitim": "Son Dakika Haberler | Canlı TV, Fragman ve Yayın Akışı | Haber Sunum | Son dakika haberleri, gündem ve spor. Kanal D, Sh",
 "yerel": false
 },
+"haberturk.com": {
+"t": 1798187522,
+"tanitim": "Habertürk - Güncel Haberler, Son Dakika Haberleri ve Günün Haberleri | Haberler, son dakika haberleri ve en son gelişmel",
+"yerel": false
+},
 "habervakti.com": {
 "t": 1798182130,
 "tanitim": "Haber Vakti » Son Dakika Haber, Güncel Haberler, Gazeteler | Türkiye ve dünyadan en güncel haberler, son dakika haberler",
@@ -347,6 +362,11 @@
 "hurriyet.com.tr": {
 "t": 1798174939,
 "tanitim": "Hürriyet - Haber, Son Dakika Haberler, Güncel Gazete Haberleri | Haberler, son dakika haberleri, yerel ve dünyadan en gü",
+"yerel": false
+},
+"igdirhaber.net": {
+"t": 1798185741,
+"tanitim": "Iğdır Haber | Iğdır Son Dakika ve Güncel Haberler | Iğdır Haber, Iğdır ve ilçelerindeki gelişmeleri yakından takip eder.",
 "yerel": false
 },
 "iha.com.tr": {
@@ -444,6 +464,11 @@
 "tanitim": "Manisa Haber | Doğru, güvenilir ve tarafız habercilik",
 "yerel": false
 },
+"mansethaber.com": {
+"t": 1798185741,
+"tanitim": "Manşet Haber | Manşet Haber, Türkiye ve dünyadan en güncel gelişmeleri tarafsız ve hızlı bir şekilde okuyucularına ulaşt",
+"yerel": false
+},
 "marmarahaber.com.tr": {
 "t": 1798162328,
 "tanitim": "Marmara Haber - Tekirdağ ve Marmara Bölgesi'nin Güncel Haber Sitesi | Marmara Haber, Tekirdağ başta olmak üzere Marmara ",
@@ -522,6 +547,11 @@
 "ngazete.com": {
 "t": 1798174939,
 "tanitim": "N Gazete | N Gazete | Haber,haberler",
+"yerel": false
+},
+"nirvanahaber.com": {
+"t": 1798185741,
+"tanitim": "Haber, Son Dakika Haberler, Güncel Gazete Haberleri - Nirvana Haber | Haberler, son dakika haberleri, yerel ve dünyadan ",
 "yerel": false
 },
 "odatv.com": {
@@ -701,6 +731,11 @@
 },
 "yenicaggazetesi.com": {
 "t": 1798183925,
+"tanitim": "",
+"yerel": null
+},
+"yenigiresun.net": {
+"t": 1798187522,
 "tanitim": "",
 "yerel": null
 },
