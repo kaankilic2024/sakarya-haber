@@ -1,12 +1,27 @@
 {
+"10haber.net": {
+"t": 1798281118,
+"tanitim": "10Haber-Güne başlarken bilmek isteyeceğiniz en önemli 10 Haber",
+"yerel": false
+},
 "12punto.com.tr": {
 "t": 1798212724,
 "tanitim": "12punto Haber ve İçerik Platformu - Güncel Son Dakika Haberleri | 12Punto - Bağımsız, tarafsız, ilkeli, özgün ve doğru h",
 "yerel": false
 },
+"1news.az": {
+"t": 1798527109,
+"tanitim": "1News.az – Новости Азербайджана сегодня | Последние новости мира | Самые свежие новости Азербайджана и Баку на сегодня. ",
+"yerel": false
+},
 "2mart.com.tr": {
 "t": 1798189341,
 "tanitim": "2Mart, 2 mart | 2Mart, 2 mart",
+"yerel": false
+},
+"365scores.com": {
+"t": 1798532986,
+"tanitim": "",
 "yerel": false
 },
 "61saat.com": {
@@ -34,9 +49,34 @@
 "tanitim": "Adana Masası - Adana Haber | Adana Masası - Adana Haber - Adana Sondakika Haber | Adana Haber,Adana Masası,Adana Son Dak",
 "yerel": false
 },
+"adliyehaber.com.tr": {
+"t": 1798637522,
+"tanitim": "Adliye Haber – Adliye ve hukuk haberleri",
+"yerel": false
+},
+"afyonanahaber.com.tr": {
+"t": 1798282935,
+"tanitim": "Afyon Son Dakika Haberleri | Afyon Haber | Afyon haberleri, son dakika gelişmeleri, Afyonkarahisar güncel trafik, asayiş",
+"yerel": false
+},
+"afyonstarhaber.com": {
+"t": 1798300953,
+"tanitim": "Afyon Star Haber - Afyonkarahisar Son Dakika ve Güncel Haberler | Afyon Haber - Afyonkarahisar son dakika haberleri, gün",
+"yerel": false
+},
 "afyonturkeligazetesi.com": {
 "t": 1798174939,
 "tanitim": "Afyon Haber - Son Dakika Afyon Haberleri | Afyonkarahisar’dan Son Dakika Haberleri, Güncel Gelişmeler ve Tarafsız Yerel ",
+"yerel": false
+},
+"agos.com.tr": {
+"t": 1798637522,
+"tanitim": "Agos | Demokratikleşme, azınlık hakları, geçmişle yüzleşme, Türkiye’deki çoğulculuğun korunması ve geliştirilmesi konula",
+"yerel": false
+},
+"ahaber.com.tr": {
+"t": 1798441330,
+"tanitim": "A Haber Son Dakika | Gündem ve Canlı Yayın İzle HD | A Haber son dakika ve gündemi takip edin. Siyaset, ekonomi, dünyada",
 "yerel": false
 },
 "aile.gov.tr": {
@@ -54,9 +94,19 @@
 "tanitim": "Ajans Erzincan - Erzincanın Güncel Haber Sitesi | Erzincan'da güncel haberler ve bölgesel gelişmeler! Doğru, Tarafsız ve",
 "yerel": false
 },
+"ajanshaber.com.tr": {
+"t": 1798261343,
+"tanitim": "AjansHaber — Güncel Haber Akışı | Türkiye ve dünyadan güncel haberler, son dakika gelişmeleri ve haber ajansı akışı tek ",
+"yerel": false
+},
 "ajansnews.com.tr": {
 "t": 1798162328,
 "tanitim": "Ajans News - ajansnews.com.tr - Ajans News Haber - Doğru Ve Güncel Haberin Adresi | Gündem,siyaset,haber,politika,yerel ",
+"yerel": false
+},
+"ajansspor.com": {
+"t": 1798441330,
+"tanitim": "Spor Haberleri - Son Dakika Transfer, Maç Sonuçları | Ajansspor | Son dakika spor haberleri Ajansspor'da. Tüm branşlarda",
 "yerel": false
 },
 "ajansturkhaber.com": {
@@ -69,39 +119,164 @@
 "tanitim": "Akçakoca TV - Akçakoca Haberleri, Son Dakika Akçakoca Haber | Akçakoca TV: Akçakoca ve Düzce'den son dakika haberleri, a",
 "yerel": false
 },
+"aksam.com.tr": {
+"t": 1798315339,
+"tanitim": "AKAM - Haberler - Son Dakika Haberleri | Gndemden son dakika haberleri, tm dnyadan gelimeler, ne kan haber balklar Akam'",
+"yerel": false
+},
+"aksarayolayhaber.com.tr": {
+"t": 1798560136,
+"tanitim": "Aksaray Haber -Aksaray Olay Haber - Aksaray Haberleri | Aksaray Haber aksaray haber, aksaray olay, aksaray olay haber, a",
+"yerel": false
+},
 "aksiyon.com.tr": {
 "t": 1798162328,
 "tanitim": "Aksiyon.com.TR - Güncel Haber ve Sosyal Bilgi Paylaşım Platformu | Aksiyon.com.TR olarak size gündemden ve hayatın içind",
 "yerel": false
 },
+"aksutvhaber.net": {
+"t": 1798536717,
+"tanitim": "Kahramanmaraş Son Dakika - Maraş Haberleri | Aksu TV Haber | Kahramanmaraş son dakika haberleri, deprem, siyaset, ekonom",
+"yerel": false
+},
 "alanyapostasi.com.tr": {
-"t": 1798176729,
+"t": 1798542156,
 "tanitim": "",
 "yerel": null
+},
+"almancax.com": {
+"t": 1798448536,
+"tanitim": "Almancax — A1-C2 Ücretsiz Almanca Dersleri ve Sınav Hazırlık | A1'den C2'ye ücretsiz Almanca dersleri, kelime listeleri,",
+"yerel": false
 },
 "alparslandiyari.com": {
 "t": 1798162328,
 "tanitim": "Alparslan Diyarı Gazetesi - Son Dakika Muş - Malazgirt - Bulanık Haberleri | Muş son dakika haberlerini tarafsız yerel g",
 "yerel": false
 },
+"analizgazetesi.com.tr": {
+"t": 1798610539,
+"tanitim": "Ekonomi - Politika - Kültür | Analiz Gazetesi | haber, son, dakika, magazin, siyasi, siyaset, ekonomi, türkiye, güncel, ",
+"yerel": false
+},
+"anamurekspres.com": {
+"t": 1798471918,
+"tanitim": "Dünyaya Açılan Pencereniz | Sondakika, Haberler, Haber, Magazin, Kelebek, Burç, Astroloji, Ekonomi, Devlet Desteği, Anam",
+"yerel": false
+},
+"ankahaber.net": {
+"t": 1798405341,
+"tanitim": "Anka Haber | Haberler, Son dakika haberleri ve Tüm Haberler | Türkiye ve dünyadan son dakika haberler, gündem, ekonomi, ",
+"yerel": false
+},
+"ankaramasasi.com.tr": {
+"t": 1798783335,
+"tanitim": "",
+"yerel": null
+},
+"ankaranethaber.com": {
+"t": 1798477336,
+"tanitim": "Ankara Haber sitesinde Ankara’dan son dakika gelişmeleri ve gündem haberlerini anında takip edin | Ankara haber, son dak",
+"yerel": false
+},
+"ankaraninsesi.com": {
+"t": 1798261343,
+"tanitim": "Ankara'nın Sesi | Son dakika Ankara haberleri, Ankara son haberler ve Ankara gündemi için Ankara'nın Sesi'ni okuyun. Fla",
+"yerel": false
+},
+"antalyahakkinda.com": {
+"t": 1798642934,
+"tanitim": "Antalya Haber - Antalya Son Dakika Haberleri | Antalya Hakkında | Antalya haber ajansı olarak, Antalya Hakkında son daki",
+"yerel": false
+},
+"antalyahurses.com": {
+"t": 1798866129,
+"tanitim": "",
+"yerel": null
+},
 "antalyasonhaber.com": {
 "t": 1798182130,
 "tanitim": "Antalya Son Haber | Haber,haberler,antalya haberleri,antalya son haber, akdeniz son haber,antalya son dakika | Antalya S",
 "yerel": false
+},
+"aposto.com": {
+"t": 1798781512,
+"tanitim": "Aposto | Gürültüden uzaklaş. | Türkiye ve dünyadan gündem özetleri, en güncel iş dünyası analizleri, Borsa İstanbul yoru",
+"yerel": false
+},
+"artigercek.com": {
+"t": 1798268536,
+"tanitim": "",
+"yerel": null
+},
+"aspor.com.tr": {
+"t": 1798545729,
+"tanitim": "A SPOR - TÜRKİYE'NİN 1 NUMARALI SPOR KANALI! | Son dakika spor haberleri, transfer haberleri, puan durumu, fikstür, canl",
+"yerel": false
+},
+"attyiz.biz.tr": {
+"t": 1798637522,
+"tanitim": "",
+"yerel": null
 },
 "atv.com.tr": {
 "t": 1798174939,
 "tanitim": "Dizi atv’de izlenir | En iyi yerli diziler, programlar atv’de! | atv yayın akışı, atv canlı yayın izle, atv dizileri ve ",
 "yerel": false
 },
+"avazturk.com": {
+"t": 1798563761,
+"tanitim": "Avaz Türk - Siyaset, Spor, Magazin ve Son Dakika Haberleri | Avaz Türk, Türkiye ve Dünyadan Güncel Gelişmeler, Spor, Mag",
+"yerel": false
+},
+"ayakustuhaber.com": {
+"t": 1798552938,
+"tanitim": "Ayak Üstü Haber | www.ayakustuhaber.com, Türkiye’den ve dünyadan en güncel haberleri anında sunar. Bursa gündemi, siyase",
+"yerel": false
+},
+"ayancikgazetesi.com": {
+"t": 1798450323,
+"tanitim": "Ayancık Gazetesi | Sinop Haberleri, Son Dakika Ayancık Haber | Sinop ili gündemi ve Ayancık ilçesinin son dakika ve günc",
+"yerel": false
+},
 "aydinlik.com.tr": {
-"t": 1798162328,
+"t": 1798705918,
 "tanitim": "",
 "yerel": null
+},
+"aydinpost.com": {
+"t": 1798808527,
+"tanitim": "Aydın Haber, Son Dakika Aydın Haberleri | Aydinpost.com | aydın haber, aydın haberleri, son dakika aydın, aydın güncel h",
+"yerel": false
 },
 "aydinses.com": {
 "t": 1798192937,
 "tanitim": "aydinses, ses gazetesi, aydinses gazetesi, son dakika, gazeteler, haberler , sondakika haberleri | Gündemi aydinses.com'",
+"yerel": false
+},
+"azbilliards.com": {
+"t": 1798576322,
+"tanitim": "Home Page - AZBILLIARDS.COM | |",
+"yerel": false
+},
+"babaocagi.com.tr": {
+"t": 1798394535,
+"tanitim": "Baba Ocağı | Doğru, güvenilir ve tarafız habercilik | CHP",
+"yerel": false
+},
+"bagimsizkocaeli.com.tr": {
+"t": 1798533134,
+"tanitim": "Bağımsız Kocaeli Gazetesi - Kocaeli Haber | Kocaeli'nin güncel, tam bağımsız gazetesi ve Kocaeli haber sitesi. Son dakik",
+"yerel": false
+},
+"bankaciyim.net": {
+"t": 1798421544,
+"tanitim": "Bankacıyım | Banka İş İlanları - Bankacılık Haberleri | Banka iş ilanları, bankacılık ve sigortacılık sektörüne dair gün",
+"yerel": false
+},
+"basingazetesi.net": {
+"t": 1798732931,
+"tanitim": "Haberler, Son Dakika Haberleri ve Güncel Haber -",
 "yerel": false
 },
 "baskentpostasi.com": {
@@ -114,15 +289,55 @@
 "tanitim": "Batman Rehber Gazetesi - Batman haber, Batman son dakika haberleri | Batman haber, Batman son dakika, Batman haberleri, ",
 "yerel": false
 },
+"bbnhaber.com.tr": {
+"t": 1798461122,
+"tanitim": "BBN Haber - Konya Sondakika - Konya Haberleri | Konya Haberlerini, Son Dakika Gelişmeleri ve Konyaspor haberlerini bbnha",
+"yerel": false
+},
 "belekomahaber.com": {
 "t": 1798210952,
 "tanitim": "Bilecik Haber - Bilecik Haber, Bilecik Haberleri, Bilecik ilçe ve beldelerinden basın bültenleri, asayiş haberleri, siya",
+"yerel": false
+},
+"beyazgazete.com": {
+"t": 1798444935,
+"tanitim": "BeyazGazete.com | Ajanslardan ve diğer haber kaynaklarından derlenen sondakika ve güncel haberler, özenle gruplandırılar",
+"yerel": false
+},
+"beyazperde.com": {
+"t": 1798529520,
+"tanitim": "Beyazperde: Film haberleri, eleştirileri, sinema seansları, fragmanlar, videolar, TV programları, TV dizileri! | | Beyaz",
+"yerel": false
+},
+"biganinsesi.com": {
+"t": 1798446720,
+"tanitim": "Çanakkale Biganın Sesi | Doğru, güvenilir ve tarafız habercilik | biga haber, çanakkale haber, biga son dakika, biga, ça",
 "yerel": false
 },
 "bigpara.hurriyet.com.tr": {
 "t": 1798180320,
 "tanitim": "Canlı Borsa, Altın Fiyatları, Döviz Kurları ve Ekonomi Haberleri - Bigpara | Piyasalarda son durum ne? Finans haberleri,",
 "yerel": false
+},
+"bilecikolay.com": {
+"t": 1798714948,
+"tanitim": "Bilecik- Bilecik Olay Haber | Bilecik, Bozüyük, Osmaneli, Söğüt, Pazaryeri, Gölpazarı, İnhisar, Yenipazar ile ilgili gün",
+"yerel": false
+},
+"birgun.net": {
+"t": 1798484531,
+"tanitim": "BirGün Gazetesi | Haber, Son Dakika Haberleri ve Güncel Haberler | Haberler, son dakika haberleri, siyaset, ekonomi, eme",
+"yerel": false
+},
+"bizimankara.com.tr": {
+"t": 1798434137,
+"tanitim": "Bizim Ankara | Bizde Haber Çok | Haber, Güncel Haberler, Son Dakika Haberleri, Türkiye, Dünya, Politika, Ekonomi, Finans",
+"yerel": false
+},
+"bizimyaka.com": {
+"t": 1798713125,
+"tanitim": "",
+"yerel": null
 },
 "bodrumgundem.com": {
 "t": 1798176729,
@@ -139,6 +354,11 @@
 "tanitim": "Bölge Gündemi - İç Anadolu Haberleri - Bölge Son Dakika | Bölge Gündemi; İç Anadolu haberleri, bölge son dakika haber ve",
 "yerel": false
 },
+"boluhedef.com": {
+"t": 1798693333,
+"tanitim": "Bolu Hedef - Bolu'nun Bağımsız ve Tarafsız Gazetesi | Bolu'nun Bağımsız ve Tarafsız Gazetesi, Bolu'da son dakika haberle",
+"yerel": false
+},
 "bolunabiz.com": {
 "t": 1798210952,
 "tanitim": "Bolu Nabız | Bolu'nun en güncel haberlerini, son dakika gelişmelerini, yerel etkinlikleri ve önemli olayları bolunabiz.c",
@@ -147,6 +367,11 @@
 "bolutakip.com": {
 "t": 1798176729,
 "tanitim": "Bolu Takip - Bolu Haberleri ve Son dakika Bolu Gündemi | Bolu Takip Gazetesi, Bolu’nun son dakika ve güncel haberlerini,",
+"yerel": false
+},
+"borsatek.com": {
+"t": 1798554719,
+"tanitim": "Borsatek.com I Canlı borsa ve yatırım haberleri | Borsa, döviz, altın, hisse ve ekonomi haberleri için en doğru ve günce",
 "yerel": false
 },
 "bugunkocaeli.com.tr": {
@@ -164,9 +389,19 @@
 "tanitim": "Bursa Haber - Son Dakika Bursa Haberleri - Bursada Bugün | bursa BURSA ile ilgili en yeni güncel haberler, son dakika bu",
 "yerel": false
 },
+"bursahaberdar.com": {
+"t": 1798615922,
+"tanitim": "Bursa Haberdar: Bursa Son Dakika Haber | Bursa Haberleri -Bursa Haberdar Gazetesi- Bursa Özel Haberler- Bursa Reklamlar-",
+"yerel": false
+},
 "bursahayat.com.tr": {
 "t": 1798194715,
 "tanitim": "Haberler, Son Dakika Haberleri ve Güncel Haber - Bursa Hayat Gazetesi | Bursa haberleri, yurt ve dünyadan son dakika siy",
+"yerel": false
+},
+"bursasaati.com.tr": {
+"t": 1798594320,
+"tanitim": "Bursa Saati Gazetesi - Bursa Haberleri Bursa Son Dakika Haberleri Bursa Hava durumu | Doğru, güvenilir ve tarafız haberc",
 "yerel": false
 },
 "bursatv.com.tr": {
@@ -179,10 +414,25 @@
 "tanitim": "",
 "yerel": null
 },
+"bursayadairhersey.com": {
+"t": 1798641124,
+"tanitim": "Bursa'ya Dair Her Şey – Bursa Haber, Bursa Son Dakika Haber – Bursa haber ve Bursa Son Dakika denince akla gelen kendi h",
+"yerel": false
+},
 "businessam.be": {
 "t": 1798227143,
 "tanitim": "Business AM - Think Forward | Business AM is jouw leidraad doorheen een steeds veranderende wereld. Ben jij mee? Hol nie",
 "yerel": false
+},
+"buttondown.com": {
+"t": 1798489927,
+"tanitim": "Buttondown — Newsletter software for people like you | Buttondown is the last email platform you'll migrate to. We're fo",
+"yerel": false
+},
+"canakkalekalem.com": {
+"t": 1798866129,
+"tanitim": "",
+"yerel": null
 },
 "canligaste.com": {
 "t": 1798174939,
@@ -194,6 +444,16 @@
 "tanitim": "",
 "yerel": null
 },
+"cbsnews.com": {
+"t": 1798551121,
+"tanitim": "CBS News | Breaking News, Top Stories & Exclusive Coverage | Stay informed on today's latest breaking news and exclusive",
+"yerel": false
+},
+"cinarmedya67.com": {
+"t": 1798489927,
+"tanitim": "Zonguldak Çınar Gazetesi Son Dakika Haberleri | Kozlu Haberleri, Son Dakika Haberleri, Tüm Haberler, | Zonguldak haberle",
+"yerel": false
+},
 "cnnturk.com": {
 "t": 1798218136,
 "tanitim": "CNN TÜRK Haber - Son Dakika Haberler | CNN TÜRK Tüm Haberler, son dakika haberleri, canlı yayınlar, dünyadan ve Türkiye'",
@@ -203,6 +463,11 @@
 "t": 1798182130,
 "tanitim": "",
 "yerel": null
+},
+"corludahaber.com": {
+"t": 1798637522,
+"tanitim": "Ana Sayfa | Çorlu'da Haber",
+"yerel": false
 },
 "corluhaber.com.tr": {
 "t": 1798162328,
@@ -224,8 +489,18 @@
 "tanitim": "Daily Sabah | Latest & Breaking News from Turkey | Istanbul | Latest news on politics, business, lifestyle, sports and m",
 "yerel": false
 },
+"damla.nl": {
+"t": 1798801335,
+"tanitim": "Damla - Son Dakika Haberler Güncel Gelişmeler | En son ve yeni haberler, güncel olaylar, son dakika gelişmeler, flaş ola",
+"yerel": false
+},
+"daricagazetesi.com.tr": {
+"t": 1798558319,
+"tanitim": "",
+"yerel": null
+},
 "demokratkocaeli.com": {
-"t": 1798187522,
+"t": 1798628547,
 "tanitim": "",
 "yerel": null
 },
@@ -234,10 +509,25 @@
 "tanitim": "Demirören Haber Ajansı | Güncel Son Dakika Gündem, Magazin, Ekonomi ve Yaşam Haberleri | DHA Güncel haberlerin, son daki",
 "yerel": false
 },
+"diken.com.tr": {
+"t": 1798279327,
+"tanitim": "Diken - Yaramazlara biraz batar! - Bağımsız haber sitesi | Diken – Türkiye’nin bağımsız haber sitesi.Politika, ekonomi, ",
+"yerel": false
+},
 "dikgazete.com": {
-"t": 1798174939,
+"t": 1798696931,
 "tanitim": "",
 "yerel": null
+},
+"dirilispostasi.com": {
+"t": 1798349526,
+"tanitim": "Haber - Son Dakika Haberleri - Haberler - Diriliş Postası | Diriliş Postası ekibinin hazırladığı, Türkiye ve dünyadan so",
+"yerel": false
+},
+"discoveryalert.com": {
+"t": 1798749110,
+"tanitim": "ASX Mining & Energy News and Alerts | Discovery Alert | Get the latest ASX mining and energy news, drill results, discov",
+"yerel": false
 },
 "diyarbakir.net": {
 "t": 1798178529,
@@ -248,6 +538,21 @@
 "t": 1798187522,
 "tanitim": "",
 "yerel": null
+},
+"diziler.com": {
+"t": 1798462933,
+"tanitim": "Türkiye'nin en kapsamlı dizi sitesi - dizi izle - Diziler.com | Yerli ve yabancı Diziler'e ait detaylı bilgiler, fragman",
+"yerel": false
+},
+"dogayidinle.com": {
+"t": 1798374715,
+"tanitim": "Doğayı Dinle - Doğa, Çevre, İklim ve Güncel Haberler | Doğayı Dinle’de doğa, çevre ve iklim başta olmak üzere tarım, gıd",
+"yerel": false
+},
+"donanimhaber.com": {
+"t": 1798529520,
+"tanitim": "DonanımHaber - Türkiye'nin Lider Teknoloji Sitesi | Teknolojinin nabzı Türkiye'nin lider teknoloji sitesi DH'de atıyor! ",
+"yerel": false
 },
 "dosyahaber.com": {
 "t": 1798162328,
@@ -260,12 +565,12 @@
 "yerel": false
 },
 "dunya.com": {
-"t": 1798162328,
+"t": 1798743725,
 "tanitim": "",
 "yerel": null
 },
 "duzcedamla.com": {
-"t": 1798162328,
+"t": 1798693333,
 "tanitim": "",
 "yerel": null
 },
@@ -275,7 +580,7 @@
 "yerel": false
 },
 "duzceninsesi.com.tr": {
-"t": 1798162328,
+"t": 1798720332,
 "tanitim": "",
 "yerel": null
 },
@@ -284,9 +589,29 @@
 "tanitim": "Düzce TV | Düzce TV: son dakika ve güncel haberler",
 "yerel": false
 },
+"eaglemedia.com.tr": {
+"t": 1798817515,
+"tanitim": "Beşiktaş Haberleri Son Gelişmeler EAGLE MEDIA'da | Beşiktaş haberleri ile en güncel gelişmeler, analizler ve takımla ilg",
+"yerel": false
+},
 "edirnesonhaber.com": {
 "t": 1798174939,
 "tanitim": "Edirne Haber - En Son Haberler - Son Dakika Haberleri - Edirne Haber. Son Dakika Edirne Haberleri, Güncel, TV Canlı yayı",
+"yerel": false
+},
+"egyptoil-gas.com": {
+"t": 1798443121,
+"tanitim": "Egypt Oil & Gas | Connecting The Pieces",
+"yerel": false
+},
+"ehamedya.com.tr": {
+"t": 1798606939,
+"tanitim": "EHA Medya - Etkili, Hakiki, Ahlaklı Haber | Türkiye ve dünyadan son dakika haberleri: gündem, ekonomi, spor, savunma ve ",
+"yerel": false
+},
+"ekonomi.haber7.com": {
+"t": 1798700535,
+"tanitim": "Ekonomi Haberleri, Türkiye ve Dünya Ekonomisi - Ekotrent | Güncel Ekonomi Haberleri Bu Noktada! En Son Ekonomik Gelişmel",
 "yerel": false
 },
 "ekonomigazetesi.com": {
@@ -295,13 +620,23 @@
 "yerel": false
 },
 "ekonomim.com": {
-"t": 1798162328,
+"t": 1798709518,
 "tanitim": "",
 "yerel": null
+},
+"ekonomist.com.tr": {
+"t": 1798632140,
+"tanitim": "Ekonomist - Ekonomi Haberleri ve Son Dakika Gelişmeleri | Ekonomide Türkiye ve dünyadan en son haberler, gelişmeler, gir",
+"yerel": false
 },
 "ekovitrin.com": {
 "t": 1798182130,
 "tanitim": "Ekovitrin Haber | Türkiye ve dünyadan güncel ekonomi, finans, borsa, turizm, sağlık, iş dünyası ve politika haberleri ek",
+"yerel": false
+},
+"en.apa.az": {
+"t": 1798486321,
+"tanitim": "APA.AZ- Latest news from Azerbaijan and the world | Latest news from Azerbaijan and the world, political news, economic ",
 "yerel": false
 },
 "en.haberler.com": {
@@ -314,8 +649,18 @@
 "tanitim": "Enerji Ajansı | Güneş ve Rüzgar Enerjisi Haber Portalı | Enerji Ajansı, güneş ve rüzgar enerji haberleri başta olmak üze",
 "yerel": false
 },
+"enerjifm.com.tr": {
+"t": 1798466534,
+"tanitim": "Enerji FM 100.5 - Alemin En Kral Radyosunu Dinle | En Güzel Şarkıların Tek Adresi | enerji fm, radyo, canlı yayın, müzik",
+"yerel": false
+},
+"enkocaeli.com": {
+"t": 1798853524,
+"tanitim": "",
+"yerel": null
+},
 "ensondakika.com.tr": {
-"t": 1798162328,
+"t": 1798693333,
 "tanitim": "",
 "yerel": null
 },
@@ -329,9 +674,89 @@
 "tanitim": "Ereğli Önder Gazetesi | Ereğli Haber, ereğli medya, ereğli gazeteleri, eregli haber, Güncel Haberler, Son Dakika Haberle",
 "yerel": false
 },
+"esgazete.com": {
+"t": 1798462933,
+"tanitim": "Esgazete - Eskişehir Haber, Eskişehir Son Dakika Haberleri | Eskişehir haberleri, son dakika ve flaş haberleri, Eskişehi",
+"yerel": false
+},
+"eskisehir.net": {
+"t": 1798459336,
+"tanitim": "Eskişehir Haber, Eskişehir Son Dakika Haberleri | Eskisehir.Net | Eskişehir haber, güncel Eskişehir haberleri, Eskişehir",
+"yerel": false
+},
+"eskisehirdurum.com": {
+"t": 1798275731,
+"tanitim": "Eskişehir Haber Sitesi - Eskişehir'deki tüm gelişmeler | Eskişehir Durum | Eskişehir Haber, Eskişehir Son dakika Haberle",
+"yerel": false
+},
+"eskisehirekspres.net": {
+"t": 1798462933,
+"tanitim": "Eskişehir Haber, Son Dakika Eskişehir Haberleri - Eskişehir Ekspres | Eskişehir haber, son dakika Eskişehir haberleri, a",
+"yerel": false
+},
+"eskisehirhaberajansi.com": {
+"t": 1798459336,
+"tanitim": "Eskişehir Haber Ajansı - Eskişehir Haber, Eskişehir Son Dakika | Eskişehir Haber Ajansı (EHA) Eskişehir haberleri: Eskiş",
+"yerel": false
+},
+"esyenigun.com": {
+"t": 1798462933,
+"tanitim": "Eskişehir Yenigün Gazetesi | Eskişehirspor | Eskişehir Haberleri | Eskişehir haberleri ve Eskişehirspor ile ilgili son d",
+"yerel": true
+},
+"etvturkiye.com": {
+"t": 1798277527,
+"tanitim": "Checking your browser",
+"yerel": false
+},
+"evrensel.net": {
+"t": 1798813913,
+"tanitim": "Evrensel.net - Emeğin sesi, gerçeğin habercisi | Evrensel Gazetesi - Son dakika haberleri, köşe yazıları, canlı yayınlar",
+"yerel": false
+},
+"expro.com.ua": {
+"t": 1798810313,
+"tanitim": "EXPRO Consulting | Exploration&Production Consulting (EXPRO) — провідна консалтингова компанія, яка тримає у фокусі розв",
+"yerel": false
+},
+"facebook.com": {
+"t": 1798286537,
+"tanitim": "Facebook - log in or sign up | Create an account or log into Facebook. Connect with friends, family and other people you",
+"yerel": false
+},
+"fanatik.com.tr": {
+"t": 1798639335,
+"tanitim": "Spor Haberleri - Sporda Bugün Son Dakika Haberler, Günün Güncel Spor Gazetesi | Son dakika spor haberleri, Türkiye'den v",
+"yerel": false
+},
+"fatsagazetesi.net": {
+"t": 1798779733,
+"tanitim": "",
+"yerel": null
+},
+"filashaber.com": {
+"t": 1798725732,
+"tanitim": "Filaş Haberler | adom ajans haberleri, adom medya içerikleri, flaş gelişmeler, son dakika haberleri, anlık haber bildiri",
+"yerel": false
+},
 "finans.mynet.com": {
 "t": 1798191118,
 "tanitim": "Mynet Finans Haberleri | Ekonomi Haberleri | Finans gündemi, son dakika ekonomi haberleri, borsa verileri, altın fiyatla",
+"yerel": false
+},
+"flasgazetesi.com.tr": {
+"t": 1798279327,
+"tanitim": "Ankara'da Haberin Merkezi | Flaş Gazetesi | Ankara'nın en çok okunan gazetesi | Ankara, Haber, Flas Gazetesi, Etimesgut,",
+"yerel": false
+},
+"foreks.com": {
+"t": 1798696931,
+"tanitim": "Canlı Borsa, Döviz, Altın ve Kripto Verileri | Foreks.com | ForInvest, finansal veri sağlayıcı, borsa, döviz, altın, kri",
+"yerel": false
+},
+"foro3d.com": {
+"t": 1798421544,
+"tanitim": "Foro3D - Noticias y Artículos | Noticias diarias de 3D, animación, VFX, videojuegos, impresión 3D, IA, cine y tecnología",
 "yerel": false
 },
 "forzafootball.com": {
@@ -344,14 +769,44 @@
 "tanitim": "FOTOMAÇ - SON DAKİKA transfer ve spor haberleri | Son dakika transfer haberleri, son dakika spor haberleri, Beşiktaş, Fe",
 "yerel": false
 },
+"fotospor.com.tr": {
+"t": 1798732931,
+"tanitim": "",
+"yerel": null
+},
+"fr.besoccer.com": {
+"t": 1798279327,
+"tanitim": "",
+"yerel": null
+},
 "fr.businessam.be": {
 "t": 1798225339,
 "tanitim": "Business AM - Think Forward | Business AM est le média belge qui vulgarise l'économie.",
 "yerel": false
 },
+"fr.tradingview.com": {
+"t": 1798779733,
+"tanitim": "TradingView - Suivez tous les marchés | Là où le monde consulte les graphiques, discute et trade sur les marchés. Nous s",
+"yerel": false
+},
+"fuardergisi.com.tr": {
+"t": 1798293747,
+"tanitim": "Fuar Dergisi | Fuar Dergisi, ulusal ve uluslararası fuarlar, sektörel yenilikler ve ekonomi dünyasındaki en önemli geliş",
+"yerel": false
+},
+"gazete3.com.tr": {
+"t": 1798659145,
+"tanitim": "Gazete3 | Afyon Haberleri, Son Dakika, Gündem, Spor ve Ekonomi | Gazete3; Afyonkarahisar ve Türkiye'den son dakika haber",
+"yerel": false
+},
 "gazetearena.com": {
 "t": 1798176729,
 "tanitim": "Gazete Arena | Samsun haber, son dakika gelişmeleri, Samsunspor, asayiş, ekonomi ve yerel gündem haberleri Gazete Arena’",
+"yerel": false
+},
+"gazetebirlik.com": {
+"t": 1798615922,
+"tanitim": "Yeni Birlik - Haber, Son Dakika Haberler, Güncel Haberler | Türkiye ve dünyadan son dakika haberleri, güncel gündem, eko",
 "yerel": false
 },
 "gazeteburdur.com.tr": {
@@ -364,19 +819,84 @@
 "tanitim": "Gazete Demokrat | Güncel Haberler ve Analizler | Türkiye ve dünyadan en son haberler, ekonomi, siyaset ve spor gelişmele",
 "yerel": false
 },
+"gazeteguncel.com": {
+"t": 1798554719,
+"tanitim": "Gazete Güncel | erzurum,yerel erzurum haberleri,erzurum spor haberleri, erzurum haber sitesi, erzurum yerel,web erzurum,",
+"yerel": false
+},
 "gazetegundem.tr": {
 "t": 1798162328,
 "tanitim": "Gazete Gündem | gazete güncel gazete haber güncel gazete haber son dakika gazete haber gazete haber başlıkları | Gazete ",
 "yerel": false
+},
+"gazeteilksayfa.com": {
+"t": 1798561923,
+"tanitim": "Gazete İlk Sayfa | Ankara Haber | Ankara Son Dakika Haberleri | Ankara haber, son dakika ankara haberleri ve Başkent gün",
+"yerel": false
+},
+"gazetekalem.com.tr": {
+"t": 1798311739,
+"tanitim": "GazeteKalem - Gazete Kalem Haber Sitesidir.GazeteKalem | Gazete Kalem Haber Sitesidir.",
+"yerel": false
+},
+"gazetemalatya.com": {
+"t": 1798866129,
+"tanitim": "Malatya Haber - Malatya Haber | Malatya’nın İnternet Gazetesi | Malatya haberleri, son dakika gelişmeleri ve tarafsız kö",
+"yerel": false
+},
+"gazetememur.com": {
+"t": 1798646551,
+"tanitim": "Gazete Memur-Son Dakika Memur Haber, Memur Alımı, Maaş Zammı | GazeteMemur.com'da memur alımları, kamu personeli ilanlar",
+"yerel": false
+},
+"gazetemerhaba.com": {
+"t": 1798630333,
+"tanitim": "",
+"yerel": null
+},
+"gazetepano.com": {
+"t": 1798543925,
+"tanitim": "Gazete Pano - Gündem Bu 'Pano'da | Gazete Pano: son dakika haberleri, gündem, siyaset, asayiş ve spor gelişmeleri; köşe ",
+"yerel": false
+},
+"gazetepencere.com": {
+"t": 1798444935,
+"tanitim": "",
+"yerel": null
 },
 "gazeterize.com": {
 "t": 1798162328,
 "tanitim": "Gazete Rize / Rize Haber / Rizespor Haberleri / Son Dakika Haberleri | Rize Haber, Rize Haberleri, Son Dakika Rize Haber",
 "yerel": false
 },
+"gazetevatan.com": {
+"t": 1798648338,
+"tanitim": "Gazete Vatan - Haberler, Son Dakika Haberleri ve Güncel Haber | Haberler, son dakika haberleri, yerel ve dünyadan en gün",
+"yerel": false
+},
+"gazetezebra.com.tr": {
+"t": 1798360339,
+"tanitim": "Gazete Zebra",
+"yerel": false
+},
+"gaziantep27.net": {
+"t": 1798819326,
+"tanitim": "",
+"yerel": null
+},
 "gdhdijital.com": {
 "t": 1798162328,
 "tanitim": "gdh dijital: Haberin Dijital Medyası | gdh dijital - Dijital medya haberleri, teknoloji ve daha fazlası.",
+"yerel": false
+},
+"gebzehaber.net": {
+"t": 1798729326,
+"tanitim": "Gebze Haber | Gebze yeni haber, Gebze haberleri, Darıca haberleri, Çayırova haberleri, Dilovası haberleri, Kocaeli ve Dü",
+"yerel": false
+},
+"gencgazete.net": {
+"t": 1798293747,
+"tanitim": "Genç Gazete | En güncel ve doğru İnegöl haberleri için Genç Gazete'ye hoş geldiniz. İnegöl'den son dakika haberlerini, B",
 "yerel": false
 },
 "gercekfethiye.com": {
@@ -389,9 +909,74 @@
 "tanitim": "Son Dakika Bolu Haberleri | Gerede Medya Takip | Gerede ve Bolu'ya dair güncel haberler, ilanlar, makaleler Gerede Medya",
 "yerel": false
 },
+"gezelim.com": {
+"t": 1798711354,
+"tanitim": "Seyahat, Tatil Rehberi ve Gezilecek Yerler - Gezelim | Türkiye'den ve Dünyadan en güzel seyahat ve tatil rotaları; gezil",
+"yerel": false
+},
+"giresungazete.com.tr": {
+"t": 1798318932,
+"tanitim": "Giresun Gazete Işık – Giresun Haberleri ve Son Dakika | Giresun Işık Gazetesi; Giresun, ilçeler, siyaset, ekonomi, spor ",
+"yerel": false
+},
+"guncelantalya.com": {
+"t": 1798610539,
+"tanitim": "Güncel Antalya - Antalya Son Dakika Haberleri | Antalya'nın en güçlü ve güncel haber sitesi, Antalya, haber, Antalya hab",
+"yerel": false
+},
 "gundem11.com": {
 "t": 1798210952,
 "tanitim": "Gündem11 – Bilecik'ten haberler | Bilecik'ten haberler",
+"yerel": false
+},
+"gundembesiktas.com": {
+"t": 1798628547,
+"tanitim": "One moment, please...",
+"yerel": false
+},
+"gundemebakis.com": {
+"t": 1798470154,
+"tanitim": "Gündeme Bakış | İzmir Haberleri | İzmir'de Son Dakika Haberler! | İzmir Haber, İzmir'de Son Dakika Haberleri, İzmir'e da",
+"yerel": false
+},
+"gunhaber.com.tr": {
+"t": 1798264928,
+"tanitim": "Gün Haber | Antalya'nın Haber Merkezi | Antalya, Türkiye ve dünyadan son dakika haberleri.",
+"yerel": false
+},
+"gzt.com": {
+"t": 1798455732,
+"tanitim": "Son Dakika Haberler – Gündem, Spor, Ekonomi | GZT | Türkiye’nin en büyük dijital medya markası GZT’de son dakika haberle",
+"yerel": false
+},
+"gzt26.com": {
+"t": 1798462933,
+"tanitim": "Gazete26 Eskişehir Haber | Eskişehirspor haberleri, Eskişehirspor son dakika, Eskişehirspor transfer haberleri, Eskişehi",
+"yerel": false
+},
+"haber.aero": {
+"t": 1798507916,
+"tanitim": "Haber Aero | Havacılık, Savunma, Uzay ve Teknoloji Haberleri | Havacılık ve savunma sektöründeki en güncel gelişmeleri, ",
+"yerel": false
+},
+"haber.com": {
+"t": 1798282935,
+"tanitim": "Haber.com - Türkiye'nin Güvenilir Haber Kaynağı | Son Dakika Haberleri | Güncel haberler, son dakika haberleri, spor, ek",
+"yerel": false
+},
+"haber.doviz.com": {
+"t": 1798624926,
+"tanitim": "Ekonomi Haberleri, Türkiye ve Küresel Piyasalardaki Son Dakika Gelişmeler | Türkiye ve dünya piyasalarından, gündeme dai",
+"yerel": false
+},
+"haber.sol.org.tr": {
+"t": 1798482719,
+"tanitim": "soL Haber",
+"yerel": false
+},
+"haber.tr": {
+"t": 1798308139,
+"tanitim": "Haber TR - Son Dakika Haberler ve Güncel Gelişmeler | Haber TR ile son dakika haberler, güncel gelişmeler ve gündeme dai",
 "yerel": false
 },
 "haber228.com": {
@@ -399,9 +984,24 @@
 "tanitim": "Bilecik Haber – Haber228.com – Bilecik haberleri | Haber228.com - Bilecik haberleri",
 "yerel": false
 },
+"haber26.com.tr": {
+"t": 1798272121,
+"tanitim": "Haber 26 | Doğru, güvenilir ve tarafsız habercilik | haber yazılımı, haber scripti, en iyi haber yazılımı, en iyi haber ",
+"yerel": false
+},
 "haber365.com": {
 "t": 1798183925,
 "tanitim": "Haber365 - Haberler, Son Dakika Haberler, Güncel Haberler | Haberler, Son Dakika Haberler, Güncel Haberler, Son Dakika, ",
+"yerel": false
+},
+"haber46.com.tr": {
+"t": 1798457531,
+"tanitim": "Haber46 Kahramanmaraş Haber Son Dakika Türkiye Haberleri, Güncel Ekonomi Spor Magazin Siyasi Haberler, | Kahramanmaraş v",
+"yerel": false
+},
+"haber500.com": {
+"t": 1798394535,
+"tanitim": "Haber 500 | Güncel Haberler | Haber 500 ile gündemi yakala! Son dakika haberler, güncel gelişmeler, ekonomi, spor ve dah",
 "yerel": false
 },
 "haber61.net": {
@@ -419,19 +1019,54 @@
 "tanitim": "Haber Aktüel | Son Dakika Haberler ve Güncel Gelişmeler | Haber, son dakika haberler ve en güncel gelişmeler Haber Aktüe",
 "yerel": false
 },
+"haberankara.com": {
+"t": 1798484531,
+"tanitim": "Haber Ankara - Ankara Haber, Son Dakika Ankara Haberleri | Haber Ankara: Ankara'dan son dakika haberleri, ilçe ilçe günd",
+"yerel": false
+},
+"haberay.com.tr": {
+"t": 1798347733,
+"tanitim": "Haberay - Son Dakika Haberler | Haberay; Türkiye ve dünyadan son dakika haberleri, gündem, ekonomi, spor ve magazin. Hav",
+"yerel": false
+},
 "haberaydin.com": {
 "t": 1798162328,
 "tanitim": "Haber Aydın | Aydın Haberleri, Son Dakika ve Güncel Gelişmeler | Aydın'dan güncel gelişmeler, son dakika haberleri, sıca",
 "yerel": false
 },
+"habercitv.com.tr": {
+"t": 1798248710,
+"tanitim": "Haberci TV - Türkiye'den Haberler | Türkiye'den Haberler. Haberci TV | turkiye, haber, haberler, sondakika, haberportal,",
+"yerel": false
+},
 "haberdairesi.com": {
-"t": 1798191118,
+"t": 1798815725,
 "tanitim": "",
 "yerel": null
+},
+"haberdenizde.com": {
+"t": 1798453942,
+"tanitim": "Haber Denizde - Anasayfa | HaberDenizde.com'a hoşgeldiniz!",
+"yerel": false
+},
+"haberege.com.tr": {
+"t": 1798473730,
+"tanitim": "Haber Ege - Son Dakika Haberler | Haber Ege; İzmir ve Ege’den son dakika haberleri, siyaset, ekonomi, yerel gelişmeler v",
+"yerel": false
 },
 "habererk.com": {
 "t": 1798205520,
 "tanitim": "Habererk.com | Her şey bir okuyucu ile başlar",
+"yerel": false
+},
+"haberet.com": {
+"t": 1798540322,
+"tanitim": "",
+"yerel": null
+},
+"haberextra.com.tr": {
+"t": 1798624926,
+"tanitim": "Haber Extra Tokat'tan Son dakika Şeffaf ve Hızlı Haberler | Tokat ve ilçelerinde gün içinde yaşanan tüm son dakika olay ",
 "yerel": false
 },
 "habergazetesi.com.tr": {
@@ -439,9 +1074,29 @@
 "tanitim": "Haber Gazetesi | Samsun Haber, Samsun güncel haberlerin yer aldığı bir haber sitesidir. | samsun, samsun haber, samsun h",
 "yerel": false
 },
+"haberglobal.com": {
+"t": 1798437745,
+"tanitim": "",
+"yerel": null
+},
 "habergo.com.tr": {
 "t": 1798191118,
 "tanitim": "HaberGo - Son Dakika Haberleri, Türkiye ve Dünya Gündemi | Son dakika haberleri, Türkiye ve dünya gündemi, ekonomi, spor",
+"yerel": false
+},
+"habergundemim.com": {
+"t": 1798488148,
+"tanitim": "Haber Gündemim - Son Dakika Haberler | İzmir ve Ege’den tüm Türkiye'ye son dakika haberleri, siyaset, ekonomi, yerel gel",
+"yerel": false
+},
+"haberiniz.com.tr": {
+"t": 1798444935,
+"tanitim": "",
+"yerel": null
+},
+"haberizlenim.com": {
+"t": 1798664552,
+"tanitim": "Haberizlenim | Güncel Haber, Son Dakika Haberler | Haber İzlenim'de Türkiye ve Dünya Gündemindeki tüm gelişmeleri doğru ",
 "yerel": false
 },
 "haberkenti.com": {
@@ -454,6 +1109,16 @@
 "tanitim": "Haberler.com - Son Dakika Haberler ve Güncel Haberler | Haber ve son dakika haberleri, güncel haberler, magazin, spor ve",
 "yerel": false
 },
+"haberlerankara.com": {
+"t": 1798261343,
+"tanitim": "Haberler Ankara - Ankara Haber - Son Dakika Ankara Haberleri | Ankara Haber ve son dakika Ankara haberleri Haberler Anka",
+"yerel": false
+},
+"habermat.com": {
+"t": 1798536717,
+"tanitim": "Haber Mat - Güncel Devlet Yardımları, Belediye Destekleri ve İş İlanları | 2026 güncel devlet yardımları, büyükşehir bel",
+"yerel": false
+},
 "habermilas.com": {
 "t": 1798209120,
 "tanitim": "",
@@ -464,9 +1129,19 @@
 "tanitim": "Haberport.com - Sondakika Güncel Bağımsız Tarafsız Haberler | Sondakika Güncel Bağımsız Tarafsız Haberler",
 "yerel": false
 },
+"habersbalikesir.com": {
+"t": 1798277527,
+"tanitim": "Haber S | Haber S Balıkesir | Son Dakika Haberler | Haber S, Balıkesir'de Haberin Dijital Merkezi Mottosuyla Balıkesir v",
+"yerel": false
+},
 "habersunum.com": {
 "t": 1798162328,
 "tanitim": "Son Dakika Haberler | Canlı TV, Fragman ve Yayın Akışı | Haber Sunum | Son dakika haberleri, gündem ve spor. Kanal D, Sh",
+"yerel": false
+},
+"haberton.com": {
+"t": 1798493523,
+"tanitim": "Haberton | Son Dakika Haberleri ve En Güncel Gelişmeler | Son dakika gelişmeleri, ekonomi, spor ve dünya gündemi Haberto",
 "yerel": false
 },
 "haberturk.com": {
@@ -479,19 +1154,59 @@
 "tanitim": "Haber Vakti » Son Dakika Haber, Güncel Haberler, Gazeteler | Türkiye ve dünyadan en güncel haberler, son dakika haberler",
 "yerel": false
 },
+"habokado.com": {
+"t": 1798576322,
+"tanitim": "Habokado : Haberi Yapay Zeka ile Özetinden Okuyun - Haberler",
+"yerel": false
+},
 "halktv.com.tr": {
-"t": 1798189341,
+"t": 1798464721,
 "tanitim": "",
 "yerel": null
+},
+"hatayekspres.com": {
+"t": 1798642934,
+"tanitim": "Hatay Haber — Son Dakika Gelişmeler ve Yerel Gündem | Hatay Ekspres | Hatay haberleri, son dakika gelişmeleri, yerel gün",
+"yerel": false
 },
 "havadis.com": {
 "t": 1798162328,
 "tanitim": "Havadis | Son Dakika Haberleri ve Güncel Gündem | Havadis'te son dakika haberleri, Türkiye ve dünya gündemi, ekonomi, si",
 "yerel": false
 },
+"havasosyalmedya.com": {
+"t": 1798540322,
+"tanitim": "Anasayfa - HavaSosyalMedya",
+"yerel": false
+},
+"herdemaviation.com": {
+"t": 1798480943,
+"tanitim": "Havacılık Haberleri - Son Dakika Havayolu Haberleri - Herdem Aviation | Havacılık haberleri, son dakika havayolu, havali",
+"yerel": false
+},
+"heyhaber.com": {
+"t": 1798282935,
+"tanitim": "Hey Haber | Hey Haberin Var mı? | Türkiye ve dünyadan son dakika haberleri; gündem, ekonomi, spor, teknoloji, magazin ve",
+"yerel": false
+},
+"hibya.com": {
+"t": 1798299121,
+"tanitim": "Hibya Haber Ajansı | Türkiye`den ve dünyadan tüm haberler, son dakika haberler, Hibya Haber Ajansı farkı ile bu sitede. ",
+"yerel": false
+},
+"hisse.net": {
+"t": 1798698722,
+"tanitim": "Ekonomi Haberleri | Canlı Borsa, Altın Fiyatları ve Döviz Kurları | Ekonomi haberleri, borsa ve finans verileri, altın f",
+"yerel": false
+},
 "hurriyet.com.tr": {
 "t": 1798174939,
 "tanitim": "Hürriyet - Haber, Son Dakika Haberler, Güncel Gazete Haberleri | Haberler, son dakika haberleri, yerel ve dünyadan en gü",
+"yerel": false
+},
+"hurriyetdailynews.com": {
+"t": 1798527109,
+"tanitim": "Turkish News - Latest News from Turkey - Hürriyet Daily News | Hürriyet Daily News is the leading news source for Turkey",
 "yerel": false
 },
 "igdirhaber.net": {
@@ -504,9 +1219,29 @@
 "tanitim": "İHA",
 "yerel": false
 },
+"ilketv.com.tr": {
+"t": 1798362127,
+"tanitim": "İlke TV",
+"yerel": false
+},
+"ilkses.com.tr": {
+"t": 1798311739,
+"tanitim": "İzmir Haber, Son Dakika İzmir Haberleri - İLKSES Gazetesi | İzmir haberlerinin doğru adresi İlkses Gazetesi! Siyaset, ek",
+"yerel": false
+},
+"imzagazetesi.com": {
+"t": 1798347733,
+"tanitim": "Zonguldak Haber - Son Dakika - İmza Gazetesi | Zonguldak haber alanında öncü olan İmza Gazetesi; ilginizi çekecek yerel ",
+"yerel": false
+},
 "indigodergisi.com": {
 "t": 1798176729,
 "tanitim": "İndigo Dergisi - Bağımsız ve Tarafsız Yayıncılık | İndigo Dergisi, 2005'ten beri yayında olan haber ve analiz sitesi. Gü",
+"yerel": false
+},
+"inegolonline.com": {
+"t": 1798558319,
+"tanitim": "İnegöl Haberleri - Son Dakika İnegöl | İnegöl Online | İnegöl haberleri, İnegöl son dakika, İnegöl Online, İnegöl haber,",
 "yerel": false
 },
 "instagram.com": {
@@ -519,10 +1254,35 @@
 "tanitim": "İşçi Haber - İşçi Haber - İşçi Haberleri, Son Dakika Haberleri, Güncel Haberler | İşçi Haber taşeron kamu ve özel sektör",
 "yerel": false
 },
+"isindetayi.com": {
+"t": 1798272121,
+"tanitim": "İşin Detayı Haber / Haber, Son Dakika Haberler, Güncel Gazete Haberleri | Haberler ve ekonomide son dakika gelişmeleri t",
+"yerel": false
+},
+"isinolsa.com": {
+"t": 1798637522,
+"tanitim": "İşin Olsa | Kamu Memur Personel Alımı İlanları | Kamu, Özel Sektör, memur alımı, personel alımı, Kamu personeli alımı, G",
+"yerel": false
+},
 "istekocaeli.com": {
-"t": 1798162328,
+"t": 1798693333,
 "tanitim": "",
 "yerel": null
+},
+"istikbalgazetesi.com": {
+"t": 1798639335,
+"tanitim": "Eskişehir Haberleri | İstikbal Gazetesi | İstikbal Gazetesi güncel Eskişehir son dakika haberleri spor ve Eskişehirspor ",
+"yerel": false
+},
+"izgazete.net": {
+"t": 1798266738,
+"tanitim": "İz Gazete - İzmir Haberleri - Son Dakika Haberler | İz Gazete, İzmir haberleri, son dakika izmir haberleri, güncel ve en",
+"yerel": false
+},
+"kalkine.co.uk": {
+"t": 1798713125,
+"tanitim": "FTSE Live Today: FTSE Index Updates, FTSE Futures, Prices & Market News | Kalkine | FTSE live today with FTSE index upda",
+"yerel": false
 },
 "kamu3.com": {
 "t": 1798183925,
@@ -534,9 +1294,34 @@
 "tanitim": "",
 "yerel": null
 },
+"karabukpostasi.com": {
+"t": 1798641124,
+"tanitim": "",
+"yerel": null
+},
+"karadenizgazete.com.tr": {
+"t": 1798556548,
+"tanitim": "Karadeniz Gazetesi | Karadeniz'in En Büyük Basılı, İnternet Gazetesi | Karadeniz'in En Popüler Gazetesi | Karadeniz habe",
+"yerel": false
+},
+"karadenizhaberajansi.com": {
+"t": 1798455732,
+"tanitim": "Karadeniz Haber Ajansı | Karadeniz Haber Ajansı ve internet Gazetesi olarak, Tüm Dünya Bölgenin illeri ve ilçeleri hakkı",
+"yerel": false
+},
 "karar.com": {
 "t": 1798218136,
 "tanitim": "KARAR - Haber, son dakika haberler, güncel haber, köşe yazıları | Türkiye ve dünyadan en son haberler, son dakika haber,",
+"yerel": false
+},
+"kartepesehir.com": {
+"t": 1798828312,
+"tanitim": "",
+"yerel": null
+},
+"kayserigurhaber.com": {
+"t": 1798367518,
+"tanitim": "GÜNCEL VE DOĞRU HABERİN ADRESİ; 'KAYSERİ GÜRHABER' | Kayseri haberleri, Kayseri Gürhaber, sivas haberleri, niğde haberle",
 "yerel": false
 },
 "kayserihaber.com.tr": {
@@ -549,18 +1334,38 @@
 "tanitim": "Kelkit Vadisi Haber | Tokat, Gümüşhane ve Bölge Son Dakika | Kelkit Vadisi son dakika haberleri: Tokat, Erbaa, Niksar, G",
 "yerel": false
 },
+"kenthaber27.com": {
+"t": 1798466534,
+"tanitim": "",
+"yerel": null
+},
+"kgrthaber.com": {
+"t": 1798783335,
+"tanitim": "Karaman Haber - Son Dakika Karaman Haberleri | Karaman Haber ve Son Dakika Karaman Haberleri İçin En Doğru Adres! Karama",
+"yerel": false
+},
+"kocaeli.edu.tr": {
+"t": 1798633922,
+"tanitim": "",
+"yerel": null
+},
 "kocaelibarisgazetesi.com": {
-"t": 1798183925,
+"t": 1798633922,
 "tanitim": "",
 "yerel": null
 },
 "kocaelidenge.com": {
-"t": 1798178529,
+"t": 1798698722,
+"tanitim": "",
+"yerel": null
+},
+"kocaelifikir.com": {
+"t": 1798615922,
 "tanitim": "",
 "yerel": null
 },
 "kocaeligundem.com": {
-"t": 1798162328,
+"t": 1798695119,
 "tanitim": "",
 "yerel": null
 },
@@ -569,8 +1374,13 @@
 "tanitim": "",
 "yerel": null
 },
+"kocaelikoz.com": {
+"t": 1798306311,
+"tanitim": "",
+"yerel": null
+},
 "kocaelisehirgazetesi.com": {
-"t": 1798198330,
+"t": 1798680729,
 "tanitim": "",
 "yerel": null
 },
@@ -578,6 +1388,26 @@
 "t": 1798162328,
 "tanitim": "Kocaeli Haberleri, Son Dakika Kocaeli Haber | Kocaeli TV | Kocaeli'den en güncel son dakika haberleri, gündem, ekonomi v",
 "yerel": false
+},
+"konhaber.com": {
+"t": 1798360339,
+"tanitim": "",
+"yerel": null
+},
+"konyabakis.com": {
+"t": 1798450323,
+"tanitim": "Konya Bakış | Konya Bakış Gazetesi Konya'nın ve Türkiye'nin en güncel haber sitesi Konya'ya dair herşey en güvenilir hab",
+"yerel": false
+},
+"konyaimza.com": {
+"t": 1798468321,
+"tanitim": "Konya İmza - Konya Haber - Güncel Konya Haberleri - Son dakika Haber | Konya haberleri, Konyaspor haberleri, Konya son d",
+"yerel": false
+},
+"konyaninsesi.com.tr": {
+"t": 1798450323,
+"tanitim": "",
+"yerel": null
 },
 "konyapostasi.com.tr": {
 "t": 1798162328,
@@ -594,14 +1424,69 @@
 "tanitim": "Köroğlu Gazetesi | Bolu | Bolu'daki son dakika haberleri ve gelişmeleri takip edin. Köroğlu Gazetesi, Bolu haberlerini s",
 "yerel": false
 },
+"kulis.tv": {
+"t": 1798462933,
+"tanitim": "Kulis TV - Sadece Haber | Şanlıurfa başta olmak üzere Bölgenin en çok okunan ve tıklanan haber sitesi |",
+"yerel": false
+},
 "leblebi.tv": {
 "t": 1798176729,
 "tanitim": "LEBLEBİ TV | Web TV'nin Renkli Yüzü | leblebi tv, çorum asayiş haberleri, çorum son dakika haberleri, ekonomi haberleri,",
 "yerel": false
 },
+"log.com.tr": {
+"t": 1798446720,
+"tanitim": "Teknoloji haberleri - LOG | Teknoloji haberleri, otomobil haberleri, teknolojik ürün incelemeleri, videolar, popüler-bil",
+"yerel": false
+},
+"m.aa.com.tr": {
+"t": 1798367518,
+"tanitim": "Anadolu Ajansı | Güvenilir haberin kaynağı. Anadolu Ajansı, Türkiye, dünya, ekonomi, spor, sağlık ve teknoloji alanların",
+"yerel": false
+},
+"m.baskagazete.com": {
+"t": 1798455732,
+"tanitim": "Başka Gazete | Son Dakika Bursa Haberleri, Bursa, Bursaspor, Güncel, Magazin",
+"yerel": false
+},
+"m.bursadabugun.com": {
+"t": 1798713125,
+"tanitim": "Bursada Bugün - Bursa bursa haber bursa haberi bursa haberleri Bursa | Bursa haberleri asayiş, ekonomi, spor, magazin, e",
+"yerel": false
+},
+"m.dongqiudi.com": {
+"t": 1798448536,
+"tanitim": "头条新闻资讯_懂球帝 | 头条资讯- | 懂球帝（Dongqiudi）官方手机版：提供全球足球与篮球头条新闻、英超西甲意甲德甲欧冠中超NBA实时比分直播、最新联赛积分榜、赛程赛果、转会动态与深度战术报道。",
+"yerel": false
+},
+"m.doviz.com": {
+"t": 1798560136,
+"tanitim": "Canlı Döviz Kurları, Altın Fiyatları ve Borsa | Dolar, euro ve altın bugün ne kadar? Canlı döviz kurları, altın fiyatlar",
+"yerel": false
+},
 "m.haber7.com": {
 "t": 1798162328,
 "tanitim": "Haber 7 - Haber - Haberler - Son Dakika Haberleri | Haber 7, Türkiye ve Dünya'dan Son Dakika Haberleri, En Son Haberler,",
+"yerel": false
+},
+"m.sabah.com.tr": {
+"t": 1798484531,
+"tanitim": "Sabah - Haberler, Son Dakika Haber, Güncel ve Gazete Haberleri | Güncel haberler ve son dakika haber başlıkları için tık",
+"yerel": false
+},
+"malatyahamle.com": {
+"t": 1798866129,
+"tanitim": "Malatya Hamle — Malatya'nın hamle yapan haber sitesi | Malatya'dan güncel haberler, son dakika gelişmeleri ve şehir günd",
+"yerel": false
+},
+"malatyatekhaber.com": {
+"t": 1798556548,
+"tanitim": "Ana Sayfa - Malatya Tek Haber",
+"yerel": false
+},
+"manilatimes.net": {
+"t": 1798713125,
+"tanitim": "The Manila Times | News | Opinion | Philippines | Asia | World | The Manila Times is a national daily newspaper in the P",
 "yerel": false
 },
 "manisaaktifhaber.com.tr": {
@@ -614,9 +1499,29 @@
 "tanitim": "Manisa Haber | Doğru, güvenilir ve tarafız habercilik",
 "yerel": false
 },
+"manisahaberler.com.tr": {
+"t": 1798300953,
+"tanitim": "manisahaberler.com.tr - haber, ajans, özel haber, gazete,istanbul,siyaset,politika,medya,politika haberleri,magazin,spor",
+"yerel": false
+},
+"manisahaberleri.com": {
+"t": 1798608720,
+"tanitim": "Manisa Haberleri | Manisahaberleri.com | Manisa'nın güncel, güvenilir, bağımsız yerel haber sitesi. | manisahaberleri.co",
+"yerel": false
+},
 "mansethaber.com": {
 "t": 1798185741,
 "tanitim": "Manşet Haber | Manşet Haber, Türkiye ve dünyadan en güncel gelişmeleri tarafsız ve hızlı bir şekilde okuyucularına ulaşt",
+"yerel": false
+},
+"marasbugun.com.tr": {
+"t": 1798491735,
+"tanitim": "Kahramanmaraş Bugün Gazetesi – Maraş Haber, KahramanMaraş Haberleri | Kahramanmaraş'ın nabzı marasbugun.com.tr'de atıyor",
+"yerel": false
+},
+"marinelink.com": {
+"t": 1798716726,
+"tanitim": "Maritime News, Maritime Magazine | Marine Industry News, Maritime Shipping News, Shipbuilding, Coast Guard, Navy, Mariti",
 "yerel": false
 },
 "marmarahaber.com.tr": {
@@ -629,9 +1534,24 @@
 "tanitim": "Mavi Kocaeli - Haberler - Son Dakika Haberleri - Güncel Haberler | Mavi Kocaeli Haberler - Son Dakika Haberleri, Güncel ",
 "yerel": false
 },
+"mavimarmaragazetesi.com": {
+"t": 1798716726,
+"tanitim": "",
+"yerel": null
+},
 "mebpersonel.com": {
 "t": 1798210952,
 "tanitim": "MEB Personel - En Güncel Öğretmen Haber, Atamaları, Maaşları, MEB Duyuruları | MEB Personel - En Güncel Öğretmen Haber, ",
+"yerel": false
+},
+"medimagazin.com.tr": {
+"t": 1798707732,
+"tanitim": "Medimagazin Sağlık Haberleri | Türkiyede sağlık haberlerinin öncü web sitesi medimagazin sizlerle | haber, sağlık haberl",
+"yerel": false
+},
+"medyagazete.com": {
+"t": 1798261343,
+"tanitim": "Osmaniye Haberleri ve Son Dakika Haberleri | Medya Gazete | 12 Mart 2004 tarihinde kurulan Medya Gazete; Osmaniye ve ilç",
 "yerel": false
 },
 "medyamidas.com": {
@@ -644,8 +1564,18 @@
 "tanitim": "",
 "yerel": null
 },
+"medyatava.com.tr": {
+"t": 1798488148,
+"tanitim": "",
+"yerel": null
+},
 "medyayenigun.net": {
-"t": 1798162328,
+"t": 1798491735,
+"tanitim": "",
+"yerel": null
+},
+"memleket.com.tr": {
+"t": 1798484531,
 "tanitim": "",
 "yerel": null
 },
@@ -660,9 +1590,9 @@
 "yerel": false
 },
 "memurlar.net": {
-"t": 1798162328,
-"tanitim": "",
-"yerel": null
+"t": 1798713125,
+"tanitim": "Memur Haberleri, Memur Alım İlanları ve Maaş Hesaplama | Memurlar.Net | Memur dünyasından son dakika haberler, güncel me",
+"yerel": false
 },
 "mersinhaber.com": {
 "t": 1798162328,
@@ -680,7 +1610,7 @@
 "yerel": false
 },
 "mihraphaber.com": {
-"t": 1798162328,
+"t": 1798749110,
 "tanitim": "",
 "yerel": null
 },
@@ -694,9 +1624,24 @@
 "tanitim": "Haberler, Son Dakika Haberleri ve Güncel Haber | Milli Gazete | Türkiye ve dünya gündeminin nabzı, yarım asırlık tecrübe",
 "yerel": false
 },
+"milliirade.com": {
+"t": 1798534936,
+"tanitim": "Milli İrade Gazetesi | Eskişehir Milli İrade Gazetesi, en Kapsamlı Bölgesel Haber Sitesi. Eskişehir Haberleri, son dakik",
+"yerel": false
+},
 "milliyet.com.tr": {
 "t": 1798162328,
 "tanitim": "Milliyet - Haberler, Son Dakika Haberleri ve Güncel Haber | Türkiye gündeminden son dakika haberleri, Dünyadan flaş geli",
+"yerel": false
+},
+"mobil.aa.com.tr": {
+"t": 1798380129,
+"tanitim": "Anadolu Ajansı | Güvenilir haberin kaynağı. Anadolu Ajansı, Türkiye, dünya, ekonomi, spor, sağlık ve teknoloji alanların",
+"yerel": false
+},
+"mobil.hurriyet.com.tr": {
+"t": 1798561923,
+"tanitim": "Hürriyet - Haber, Son Dakika Haberler, Güncel Gazete Haberleri | Haberler, son dakika haberleri, yerel ve dünyadan en gü",
 "yerel": false
 },
 "msn.com": {
@@ -709,13 +1654,18 @@
 "tanitim": "MUDANYA Gazetesi – Mudanya'nın ilk marka tescilli gazetesi | MUDANYA Gazetesi, Mudanya'nın ilk marka tescilli gazetesi. ",
 "yerel": false
 },
+"muhalif.com.tr": {
+"t": 1798261343,
+"tanitim": "Muhalif - Son Dakika Haberleri - Gündem Haberleri - Köşe Yazıları - Spor Haberleri | Kendine bile muhalif! | Türkiye'den",
+"yerel": false
+},
 "mynet.com": {
 "t": 1798162328,
 "tanitim": "Mynet | Haber, Oyun, Video, Spor, Burçlar ve fazlası sizin için burada | Güncel altın fiyatları, son dakika haberleri, s",
 "yerel": false
 },
 "nefes.com.tr": {
-"t": 1798205520,
+"t": 1798473730,
 "tanitim": "",
 "yerel": null
 },
@@ -729,9 +1679,24 @@
 "tanitim": "N Gazete | N Gazete | Haber,haberler",
 "yerel": false
 },
+"nhaberizmir.com": {
+"t": 1798623140,
+"tanitim": "İzmir ve Dünyadan En Güncel Son Dakika Haberleri | İzmir haberleri, son dakika İzmir gelişmeleri, İzmir yerel haberleri,",
+"yerel": false
+},
 "nirvanahaber.com": {
 "t": 1798185741,
 "tanitim": "Haber, Son Dakika Haberler, Güncel Gazete Haberleri - Nirvana Haber | Haberler, son dakika haberleri, yerel ve dünyadan ",
+"yerel": false
+},
+"noktagazetesi.com.tr": {
+"t": 1798533134,
+"tanitim": "",
+"yerel": null
+},
+"notbir.com.tr": {
+"t": 1798522317,
+"tanitim": "Notbir — Güncel Haberler, Analizler ve Köşe Yazıları | Notbir'de gündem, ekonomi, spor ve dünya başlıklarında güncel hab",
 "yerel": false
 },
 "ntv.com.tr": {
@@ -740,13 +1705,28 @@
 "yerel": false
 },
 "odatv.com": {
-"t": 1798162328,
+"t": 1798507916,
+"tanitim": "",
+"yerel": null
+},
+"oedigital.com": {
+"t": 1798738314,
+"tanitim": "Offshore News, Offshore Engineer Magazine | Offshore oil and gas news, LNG, shale, exploration, operations and productio",
+"yerel": false
+},
+"offshore-energy.biz": {
+"t": 1798723915,
 "tanitim": "",
 "yerel": null
 },
 "oggusto.com": {
 "t": 1798182130,
 "tanitim": "OGGUSTO | Vazgeçilmez Keyfiniz | Vazgeçilmez keyfiniz OGGUSTO. Gustolu bir hayata dair stil, seyahat, sanat, gentlemen h",
+"yerel": false
+},
+"ogretmenler.net": {
+"t": 1798320738,
+"tanitim": "Ogretmenler.Net | Türkiye’nin İlk ve Tek Eğitim Temalı Ulusal Haber Sitesi ogretmenler.net www.ogretmenler.net olarak eğ",
 "yerel": false
 },
 "ogretmenlersitesi.com": {
@@ -764,9 +1744,19 @@
 "tanitim": "Onedio - Sosyal İçerik Platformu | En İyi, En Güncel, En Çok Konuşulan İçerikler Onedio'da. Reklamlara boğulmadan, farkl",
 "yerel": false
 },
+"optionfinance.fr": {
+"t": 1798722149,
+"tanitim": "Option Finance : Le média des professionnels de la finance | Option finance | Option Finance, l'hebdomadaire trait d'uni",
+"yerel": false
+},
 "orduyorum.com": {
 "t": 1798174939,
 "tanitim": "Ordu Yorum Gazetesi - Ordu Son Dakika Haberleri | Ordu’dan son dakika haberleri, yerel gelişmeler, siyaset, ekonomi ve s",
+"yerel": false
+},
+"ozgunkocaeli.com.tr": {
+"t": 1798443121,
+"tanitim": "Kocaeli Haber - Kocaeli Son Dakika - Özgün Kocaeli Gazetesi | Kocaeli haber için Lider Platform! Kocaeli Son Dakika Habe",
 "yerel": false
 },
 "paradergi.com.tr": {
@@ -774,9 +1764,39 @@
 "tanitim": "Para Dergi: Ekonomi, finans, iş dünyası ve girişimcilik haberleri | Turkuvaz Medya Grubu'nun haftalık ekonomi dergisi PA",
 "yerel": false
 },
+"patronlardunyasi.com": {
+"t": 1798660951,
+"tanitim": "Patronlar Dünyası — İş Dünyasının Kalbi | Patron, Şirket, Ekonomi ve Finans Haberleri | İş dünyasına yön veren patronlar",
+"yerel": false
+},
 "pembepusula.org": {
 "t": 1798162328,
 "tanitim": "Pembe Pusula | Bursa'nın ilk ve tek kadın gazetesi. Türkiye'nin önde gelen internet haber sitelerinden.",
+"yerel": false
+},
+"pluang.com": {
+"t": 1798713125,
+"tanitim": "",
+"yerel": null
+},
+"polatlihaberajansi.com": {
+"t": 1798261343,
+"tanitim": "Polatlı Haber Ajansı | Son Dakika Haberleri - POHA Haber | Polatlı, Haymana, Ankara ve Türkiye gündeminden son dakika ha",
+"yerel": false
+},
+"posta.com.tr": {
+"t": 1798462933,
+"tanitim": "Posta Gazetesi | Haber, Günün Güncel Haberleri ve Son Dakika Haberleri | Güncel günün haberlerin, son dakika haberlerin ",
+"yerel": false
+},
+"pravda.com.ua": {
+"t": 1798551121,
+"tanitim": "Українська правда - новини онлайн про Україну | Українська правда (УП) — головні новини України, політики, економіки, ві",
+"yerel": false
+},
+"pressnetwork.de": {
+"t": 1798642934,
+"tanitim": "- Presseportal für Pressemitteilungen und News - Das kostenlose Presseportal für Online Pressemitteilungen | PressNetwor",
 "yerel": false
 },
 "radyodurak.net": {
@@ -789,13 +1809,38 @@
 "tanitim": "RayHaber - Demiryolu | Taşımacılık | Yaşam | Güncel demiryolu, karayolu, denizyolu ve havayolu haberleri Savunma, teknol",
 "yerel": false
 },
+"risalehaber.com": {
+"t": 1798353123,
+"tanitim": "",
+"yerel": null
+},
+"rudaw.nl": {
+"t": 1798572728,
+"tanitim": "Rudaw : Uw venster op Turkije | Als je gefascineerd bent door de pracht van Turkije, zijn rijke geschiedenis, diverse cu",
+"yerel": false
+},
 "sabah.com.tr": {
 "t": 1798162328,
 "tanitim": "Sabah - Haberler, Son Dakika Haber, Güncel ve Gazete Haberleri | Güncel haberler ve son dakika haber başlıkları için tık",
 "yerel": false
 },
+"sabirgazetesi.com": {
+"t": 1798556548,
+"tanitim": "Sabır Gazetesi | Osmaniye ve ilçelerinden son dakika haberleri, yerel gelişmeler, özel haberler ve röportajlar. Türkiye ",
+"yerel": false
+},
+"safakgazete.com": {
+"t": 1798261343,
+"tanitim": "Şafak Gazetesi | Zonguldak'ın en güncel haber akışı ile sizlere güvenilir ve doğru habercilik sunuyoruz. | Haber, Güncel",
+"yerel": false
+},
+"saglikpersonelihaber.net": {
+"t": 1798394535,
+"tanitim": "Sağlık Personeli Haber Net | personel sağlık ile sağlık bakanlığı güncel hemşire, hekim ve maaş haberlerine en hızlı bir",
+"yerel": false
+},
 "sanayigazetesi.com.tr": {
-"t": 1798162328,
+"t": 1798866129,
 "tanitim": "",
 "yerel": null
 },
@@ -804,10 +1849,60 @@
 "tanitim": "Saray Medya: Konya Haber, Konya Son Dakika Haberleri | Konya'nın güncel son dakika haberlerini saray medya ile takip edi",
 "yerel": false
 },
+"sehirgazetesi.com.tr": {
+"t": 1798466534,
+"tanitim": "Şehir Gazetesi: Eskişehir Haber - Eskişehir Haberleri | Şehir Gazetesi'nin resmi haber sitesi: Eskişehir haber, Son daki",
+"yerel": false
+},
+"sektorgazetesi.com.tr": {
+"t": 1798639335,
+"tanitim": "Sektör Gazetesi - Manisa'nın En Büyük Gazetesi | Sektör Gazetesi, Manisa ve ilçeleri hakkında güncel haberler sunan bir ",
+"yerel": false
+},
+"serbestiyet.com": {
+"t": 1798875120,
+"tanitim": "Serbestiyet - Serbestiyet",
+"yerel": false
+},
+"seskocaeli.com": {
+"t": 1798713125,
+"tanitim": "",
+"yerel": null
+},
+"shiftdelete.net": {
+"t": 1798450323,
+"tanitim": "",
+"yerel": null
+},
+"simashaber.com": {
+"t": 1798279327,
+"tanitim": "Yerelden Genele sadece haber | simas haber, simashaber, son dakika haberleri, güncel haberler, istanbul haberleri, türki",
+"yerel": false
+},
 "sivasmemleket.com.tr": {
 "t": 1798189341,
 "tanitim": "",
 "yerel": null
+},
+"siyasalbirikim.com.tr": {
+"t": 1798797729,
+"tanitim": "Haberin Merkezi | Haberin Merkezi | Ziyaretçilere güzel hizmet veren site.",
+"yerel": false
+},
+"sofascore.com": {
+"t": 1798630333,
+"tanitim": "",
+"yerel": null
+},
+"sokgazetesi.com.tr": {
+"t": 1798279327,
+"tanitim": "",
+"yerel": null
+},
+"son.tv": {
+"t": 1798263118,
+"tanitim": "SON TV - Özel Haberin Kaynağı SON TV - Yargı, Hukuk ve Adliye Haberleri | SON TV, Türkiye'nin yargı ve hukuk gündemi: HS",
+"yerel": false
 },
 "sondakika.com": {
 "t": 1798162328,
@@ -818,6 +1913,11 @@
 "t": 1798162328,
 "tanitim": "Son Haberler | Finans, Teknoloji, Sağlık ve Spor Haberleri | Son Haberler haber sitesi, ekonomi, teknoloji, sağlık ve sp",
 "yerel": false
+},
+"sonkocaeli.com": {
+"t": 1798450323,
+"tanitim": "",
+"yerel": null
 },
 "sonmuhur.com": {
 "t": 1798192937,
@@ -834,14 +1934,49 @@
 "tanitim": "Sözcü Gazetesi - Haberler, son dakika haberleri, güncel haber, köşe yazıları | Haberler, son dakika haberleri, köşe yazı",
 "yerel": false
 },
+"sporekrani.com": {
+"t": 1798369333,
+"tanitim": "2026-12-27 Spor Ekranı - TV'de Canlı Spor Yayınları, Maç Hangi Kanalda | 2026-12-27 Spor Ekranı, TV'de canlı spor yayınl",
+"yerel": false
+},
+"sporexpres.com": {
+"t": 1798390925,
+"tanitim": "Spor Expres | Sakarya'nın Spor Haber Sitesi | sakaryaspor,sakarya spor,spor haber,sakarya süper Amatör,sakarya 1.Amatör",
+"yerel": true
+},
+"sporx.com": {
+"t": 1798295510,
+"tanitim": "Canl Skor, Spor Haberleri, Son Dakika Transfer ve Ma Sonular - Sporx | Canl skorlar, son dakika spor haberleri, transfer",
+"yerel": false
+},
+"ssbulten.com.tr": {
+"t": 1798552938,
+"tanitim": "Savunma Sanayi Haberleri | SSBülten | Savunma sanayi haberleri — her gün güncellenen Türkiye ve dünya gündemi, son geliş",
+"yerel": false
+},
 "star.com.tr": {
 "t": 1798212724,
 "tanitim": "STAR - Haberler - Son Dakika Haberleri | Haber, Haberler Trkiye ve Dnyadan en son haber gelimelerini an anna takip edebi",
 "yerel": false
 },
+"steady.page": {
+"t": 1798666321,
+"tanitim": "",
+"yerel": null
+},
+"superhaber.com": {
+"t": 1798459336,
+"tanitim": "",
+"yerel": null
+},
 "superkanaltv.com": {
 "t": 1798162328,
 "tanitim": "Süper Kanal TV | Süper Kanal TV – İnegöl ve Bursa Son Dakika Haberleri | haber, sondakika, haber, haberleri, bursa, habe",
+"yerel": false
+},
+"t.co": {
+"t": 1798261343,
+"tanitim": "t.co / X",
 "yerel": false
 },
 "t24.com.tr": {
@@ -859,6 +1994,11 @@
 "tanitim": "Taraklı Ajans | Sakarya'nın Taraklı ilçesinden en son dakika haberleri, güncel gelişmeler, köşe yazıları, kültür, tarih ",
 "yerel": true
 },
+"teknotalk.com": {
+"t": 1798446720,
+"tanitim": "TeknoTalk - Teknoloji Konuşalım | Teknoloji Konuşalım",
+"yerel": false
+},
 "tele1.com.tr": {
 "t": 1798162328,
 "tanitim": "Tele1 Gerçekleri İzleyin | Tele1 Doğru, güvenilir ve tarafız habercilik | tele1, tele1 TV, son dakika, tele1.com.tr, hab",
@@ -869,9 +2009,49 @@
 "tanitim": "TGRT Haber - Haberler, Son Dakika ve Canlı Haber | Son dakika ve güncel haberler için güvenilir haber kaynağı! TGRT Habe",
 "yerel": false
 },
+"ticarihayat.com": {
+"t": 1798369333,
+"tanitim": "Ankara Haberleri, Ekonomi, Finans ve İş Dünyası | Ticari Hayat | Ankara son dakika haberleri ile ekonomi, finans ve iş d",
+"yerel": false
+},
+"tigrishaber.com": {
+"t": 1798880522,
+"tanitim": "Son Dakika Diyarbakır Haberleri - Tigris Haber | Diyarbakır haberleri, Diyarbakır Son Dakika Haberleri, Diyarbakır haber",
+"yerel": false
+},
+"timeturk.com": {
+"t": 1798538531,
+"tanitim": "Timeturk - Haberler, Güncel ve Son Dakika Haberler | Türkiye'nin güvenilir haber sitesi. Son dakika haberleri, güncel ge",
+"yerel": false
+},
+"tipranks.com": {
+"t": 1798731121,
+"tanitim": "",
+"yerel": null
+},
 "tireboluhaber.net": {
 "t": 1798162328,
 "tanitim": "Son Dakika Haberler, Gündem, Ekonomi ve Spor Tirebolu Haber | Türkiye ve dünyadan en sıcak son dakika haberleri, güncel ",
+"yerel": false
+},
+"tourismtoday.net": {
+"t": 1798866129,
+"tanitim": "Turizm Haberleri | Tourism Today | Türkiye ve dünyadan güncel turizm haberleri, sektör analizleri, otel, havacılık, dest",
+"yerel": false
+},
+"tradingview.com": {
+"t": 1798731121,
+"tanitim": "TradingView — Track All Markets | Where the world charts, chats, and trades markets. We're a supercharged super-charting",
+"yerel": false
+},
+"transfermarkt.com.tr": {
+"t": 1798812112,
+"tanitim": "",
+"yerel": null
+},
+"transfermarkt.de": {
+"t": 1798520559,
+"tanitim": "Fußball-Transfers, Gerüchte, Marktwerte und News | Transfermarkt | Transfermarkt - Das Fußball-Portal mit Transfers, Mar",
 "yerel": false
 },
 "trhaber.com.tr": {
@@ -884,9 +2064,24 @@
 "tanitim": "TRT Haber: Son Dakika Haberler ile Türkiye’nin Haber Kaynağı | Haber ve son dakika güncel gelişmeler, spor ve ekonomi ha",
 "yerel": false
 },
+"trtspor.com.tr": {
+"t": 1798642934,
+"tanitim": "",
+"yerel": null
+},
+"tuba.gov.tr": {
+"t": 1798570937,
+"tanitim": "Türkiye Bilimler Akademisi | Türkiye Bilimler Akademisi | turkiye - bilimler - akademisi",
+"yerel": false
+},
 "turizmajansi.com": {
 "t": 1798162328,
 "tanitim": "Turizm Ajansı | Turizm Haberleri | Turizm Gazetesi | Turizm haberleri, güncel gelişmeler, turizm yatırımları, turizm yaz",
+"yerel": false
+},
+"turizmaktuel.com": {
+"t": 1798261343,
+"tanitim": "Turizm Aktüel - Türkiye'nin En Güncel Turizm Haberleri | Türkiye'nin en güncel turizm haberleri, otel incelemeleri ve se",
 "yerel": false
 },
 "turizmguncel.com": {
@@ -900,13 +2095,23 @@
 "yerel": false
 },
 "turkgun.com": {
-"t": 1798174939,
+"t": 1798887723,
 "tanitim": "",
 "yerel": null
+},
+"turkhaber.com": {
+"t": 1798551121,
+"tanitim": "Türkiye ve Bursa Haberleri | Son Dakika Türkiye ve Bursa haberleri, en güncel Türkiye ve Bursa haber ve detayları yayınd",
+"yerel": false
 },
 "turkinform.com.tr": {
 "t": 1798176729,
 "tanitim": "Türkinform | Güncel son dakika haberleri takip etmek için tıklayın. Güncel, son dakika, ekonomi, gündem ve en son haber ",
+"yerel": false
+},
+"turkiyedeisdunyasi.com": {
+"t": 1798286537,
+"tanitim": "Türkiye'de İş Dünyası - Ekonomi, Finans ve Piyasalar | İş dünyası, ekonomi, finans, sürdürülebilirlik ve sektör gelişmel",
 "yerel": false
 },
 "turkiyegazetesi.com.tr": {
@@ -914,13 +2119,28 @@
 "tanitim": "Türkiye Gazetesi Son Dakika Haber Ve Güncel Haberler | Haberler ve son dakika için güvenilir haber sitesi: Türkiye Gazet",
 "yerel": false
 },
+"turkiyetoday.com": {
+"t": 1798389116,
+"tanitim": "Türkiye Today | Breaking, Exclusive Content from Turkey & Region | Your gateway to gauge political, economic, cultural a",
+"yerel": false
+},
+"turksporajansi.com": {
+"t": 1798567341,
+"tanitim": "TÜRK SPOR AJANSI | TÜRKİYE'NİN TEK GÜNLÜK SPOR HABERLERİ AJANSI | TÜRKİYE'NİN TEK GÜNLÜK SPOR HABERLERİ AJANSI",
+"yerel": false
+},
 "turktime.com": {
 "t": 1798162328,
 "tanitim": "Turktime - Ulusal Haber Portalı | Gündemdeki gelişmelerin yer aldığı, özel haber ve röportajlara yer veren özgür haber p",
 "yerel": false
 },
+"turkuvazradyolar.com": {
+"t": 1798407129,
+"tanitim": "Turkuvaz Radyolar: Canlı Radyo Dinle, 13 Radyo Tek Adreste | Radyo Turkuvaz, A Haber Radyo, Turkuvaz Romantik, A Spor Ra",
+"yerel": false
+},
 "tv100.com": {
-"t": 1798232536,
+"t": 1798520559,
 "tanitim": "",
 "yerel": null
 },
@@ -939,14 +2159,49 @@
 "tanitim": "TV Bolu - Bolu Haberleri, Bolu Son Dakika Haber | Bolu son dakika haberleri, asayiş, gündem, spor, vefat ilanları, nöbet",
 "yerel": false
 },
+"tvf.org.tr": {
+"t": 1798522317,
+"tanitim": "Türkiye Voleybol Federasyonu | TVF | Milli takımlar, ligler, puan tablosu gibi voleybol hakkında birçok şeyi bulabileceğ",
+"yerel": false
+},
+"ulketv.com": {
+"t": 1798479124,
+"tanitim": "Ülke TV - Haber - Haberler - Son Dakika Haberleri - Canlı Yayın - ülketvhaber | Haber her yerde, gerçekler Ülke TV'de. Ü",
+"yerel": false
+},
+"ulusal.com.tr": {
+"t": 1798876933,
+"tanitim": "",
+"yerel": null
+},
+"upstreamonline.com": {
+"t": 1798727514,
+"tanitim": "Upstream Online | Upstream",
+"yerel": false
+},
 "urfabaraj.com": {
 "t": 1798182130,
 "tanitim": "",
 "yerel": null
 },
+"urfadabugun.com": {
+"t": 1798576322,
+"tanitim": "WWW.URFADABUGUN.COM-Şanlıurfa Haberleri | Son Dakika Urfa Haber - UrfadaBugun | #UrfaBugünŞanlıurfaHaberleri. haber, hab",
+"yerel": false
+},
 "urfadegisim.com.tr": {
 "t": 1798176729,
 "tanitim": "Urfa Değişim Gazetesi: Son Dakika Şanlıurfa Haberleri - Urfa Haberleri | Urfa Değişim Gazetesi, Şanlıurfa Son Dakika Hab",
+"yerel": false
+},
+"vanpostasigazetesi.com": {
+"t": 1798540322,
+"tanitim": "Van Haber | Van Postası Gazetesi | Son Dakika Doğu Anadolu | Sesli Van Haberleri | van haber, son dakika van haberleri, ",
+"yerel": false
+},
+"video.haber7.com": {
+"t": 1798873329,
+"tanitim": "Haber 7 TV - Haber Videoları, Güncel Videolar, Canlı Yayınlar | Haber 7 TV, Güncel Siyaset, Medya ve Dünyadan Haber Vide",
 "yerel": false
 },
 "volcanodiscovery.com": {
@@ -954,9 +2209,34 @@
 "tanitim": "VolcanoDiscovery: Volcanoes Worldwide - News, Information, Photos, and Tours to Volcanoes and Volcanic Areas, as Well as",
 "yerel": false
 },
+"worldoil.com": {
+"t": 1798749110,
+"tanitim": "World Oil: Upstream Oil & Gas News, Data and Technology | Upstream oil and gas news, prices, rig counts and technical an",
+"yerel": false
+},
 "yatirimlar.com": {
 "t": 1798174939,
 "tanitim": "Yatırımlar Dergisi | İhale Dergisi | İhale Haberleri | İhale Sonuçları | İhale Bülteni | Yatırımlar Dergisi, 1991 yılınd",
+"yerel": false
+},
+"yaylahaber.com.tr": {
+"t": 1798741910,
+"tanitim": "Çorum Haber, Çorum FK, Çorum Son Dakika Haberleri | Yayla Haber | Çorum haber, Çorum son dakika haberleri ve Çorum gazet",
+"yerel": false
+},
+"yazarhaber.com.tr": {
+"t": 1798779733,
+"tanitim": "Yazar Haber Güncel Haberler ve Son Dakika Gelişmeleri | Türkiye ve dünyadan son dakika haberleri, güncel gelişmeler, siy",
+"yerel": false
+},
+"yegitek.meb.gov.tr": {
+"t": 1798471918,
+"tanitim": "MEB YENİLİK VE EĞİTİM TEKNOLOJİLERİ GENEL MÜDÜRLÜĞÜ | YENİLİK VE EĞİTİM TEKNOLOJİLERİ GENEL MÜDÜRLÜĞÜ | YENİLİK VE EĞİTİ",
+"yerel": false
+},
+"yeniakit.com.tr": {
+"t": 1798351339,
+"tanitim": "Yeni Akit Gazetesi - Haberler - Son Dakika Haberleri | Yeni akit haber son dakika güncel haberler. Türkiyede ve dünyada ",
 "yerel": false
 },
 "yenialanya.com": {
@@ -975,12 +2255,12 @@
 "yerel": false
 },
 "yenicaggazetesi.com": {
-"t": 1798183925,
+"t": 1798705918,
 "tanitim": "",
 "yerel": null
 },
 "yenigiresun.net": {
-"t": 1798187522,
+"t": 1798567341,
 "tanitim": "",
 "yerel": null
 },
@@ -988,6 +2268,26 @@
 "t": 1798174939,
 "tanitim": "Kırıkkale Haber | Son Dakika Kırıkkale Haberleri - Yenigün Gazetesi | Kırıkkale haber, son dakika gelişmeleri, asayiş, s",
 "yerel": false
+},
+"yenihaberden.com": {
+"t": 1798876933,
+"tanitim": "",
+"yerel": null
+},
+"yenikocaeli.com": {
+"t": 1798738314,
+"tanitim": "",
+"yerel": null
+},
+"yenikonya.com.tr": {
+"t": 1798450323,
+"tanitim": "Yeni Konya Gazetesi, Konya Haber, Konya Haberleri, Konyaspor Haberleri | Konya Gazetesi, Konya’nın ve bölgenin gündemi i",
+"yerel": false
+},
+"yenimeram.com.tr": {
+"t": 1798464721,
+"tanitim": "",
+"yerel": null
 },
 "yenimesaj.com.tr": {
 "t": 1798191118,
@@ -1000,7 +2300,7 @@
 "yerel": false
 },
 "yenisokegazetesi.com": {
-"t": 1798182130,
+"t": 1798642934,
 "tanitim": "",
 "yerel": null
 },
@@ -1019,14 +2319,39 @@
 "tanitim": "Yerköy Gazetesi | Yerköy Haberleri ve Yozgat Haberleri | Yerköy Gazetesi, Yerköy haber ve Yerköy haberleri için Yerköy'ü",
 "yerel": false
 },
+"yerkoyhabergazetesi.com": {
+"t": 1798790556,
+"tanitim": "Yerköy Haber | Yerköy Haber Gazetesi - Yerköy ve Yozgat Haberleri | Yerköy haber, son dakika gelişmeleri, Yerköy vefat e",
+"yerel": false
+},
+"yildirimgazetesi.com": {
+"t": 1798399925,
+"tanitim": "Yıldırım Gazetesi - Bursa Haber - İnegöl Haber - İnegöl Gazete - Son Dakika Bursa Haberleri | Yıldırım Gazetesi - İnegöl",
+"yerel": false
+},
+"yirmidort.tv": {
+"t": 1798354938,
+"tanitim": "Yirmidört Tv Haber, 24 TV Canlı Yayın - Yirmidort.tv | Son Dakika Haberleri, Tv programları, Türkiye’ den ve dünyadan tü",
+"yerel": false
+},
 "yorumla.net": {
 "t": 1798162328,
 "tanitim": "Yorumla.Net: Gündeme Dair - Bugünün Son Dakika ve Flaş Haberleri | Son dakika haberleri kaçırmayın! Siyasetten ekonomiye",
 "yerel": false
 },
+"yozgatgazetesi.com": {
+"t": 1798371117,
+"tanitim": "Yozgat Gazetesi",
+"yerel": false
+},
 "yozgatmedya.com.tr": {
 "t": 1798162328,
 "tanitim": "Yozgat Haber - Son Dakika Haberleri | Yozgat Medya | Yozgat'ın güvenilir haber kaynağı. Son dakika Yozgat haberleri, siy",
+"yerel": false
+},
+"zafergazetesi.org": {
+"t": 1798261343,
+"tanitim": "Son Dakika Ankara Haberleri - Zafer Gazetesi | Zafer Gazetesi, Ankara'dan son dakika haberleri ve güncel gelişmeleri anı",
 "yerel": false
 }
 }
